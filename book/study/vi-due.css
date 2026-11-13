@@ -1,0 +1,53 @@
+/* Palette study: white paper, plum ink, coral and blush from WoDue. */
+html,body{background:#f2eeee;color:#342e3e}
+.board{background:radial-gradient(ellipse at 68% 3%,#edd4d0 0,transparent 43%),radial-gradient(ellipse at 4% 100%,#e3dfe6 0,transparent 47%),#f3efef}
+.identity{border-color:#cfc7cc}
+.edition span,.board-foot{color:#655b6d}
+.board-foot small{color:#8f8494}
+.cover{background:#4a3e50}
+.book-scene:before{background:#ddd6dc;box-shadow:0 24px 29px #59445220,0 7px 7px #372b3b20}
+.stack{background:repeating-linear-gradient(90deg,#eee9eb 0 2px,#c7bec7 2.4px,#fff 3.5px,#e7e1e5 4.2px);border-color:#cdc4cc}
+.folio{filter:drop-shadow(0 2px 2px #4b384033)}
+.paper{background:#fff}
+.paper:after{opacity:.07}
+.paper.left{background:linear-gradient(90deg,#f0ecef 0%,#fff 3%,#fff 88%,#f9f5f7 95%,#c3b7c2 100%)}
+.paper.right{background:linear-gradient(90deg,#c7bbc6 0%,#f4eff3 3%,#fff 7%,#fff 96%,#eee8ed 100%)}
+.running{border-color:#a299a5}
+.chapter-heading p{color:#776979}
+.year{color:#d34f3e}
+.year span{color:#342e3e}
+.catalogue{border-color:#b8acb7}
+.entry:nth-child(2n),.entry:nth-child(-n+2){border-color:#d4cad2}
+.thumb{background:#f5f1f3}
+.thumb img{mix-blend-mode:normal;filter:grayscale(1) contrast(.95)}
+.entry small{color:#7c6c7c}
+.selected{background:#fbefec}
+.selected .entry-top b{background:#d34f3e;color:white}
+.dot{background:#d34f3e}
+.babel-display>span{color:#f7efef;-webkit-text-stroke:.6px #756576}
+.babel-display>i{color:#d34f3e}
+.essay{border-color:#b8acb7}
+.project-title h2:before{background:#e7a398}
+.hero{background:#342e3e}
+.image-label{color:#fff}
+.image-label b{color:#f4afa2}
+.hero-caption{background:#d34f3e;color:#fff}
+.image-credit{border-color:#c6bbc5;color:#736475}
+.synopsis .subtle{color:#76677a}
+.project-copy dl{border-color:#d9cdd5}
+.project-copy dt{color:#89788b}
+.reading-note{background:#f9edeb;border-color:#eddbd7;box-shadow:1px 3px 3px #533d4520}
+.reading-note:before{background:#d34f3e}
+.reading-note small,.reading-note div>span{color:#8f717c}
+.note-number{color:#d34f3e}
+.note-seal{color:#e5c3bd}
+.seam{background:#a797a7;box-shadow:-2px 0 6px #69526b33,2px 0 4px #63526422;opacity:.35}
+.binding>i{background:#968591;box-shadow:inset 1px 1px 3px #514451,1px 0 1px #fff}
+.binding>span{background:linear-gradient(180deg,#efa191 0%,#df705d 24%,#bf493b 70%,#e48675 100%);border-top:1px solid #fac2b6;box-shadow:0 2px 2px #5c394a40}
+.tabs>div{background:#edc6c0;border-color:#ceaaa8;box-shadow:1px 2px 2px #5c394a20}
+.tabs .active{background:#d34f3e;color:white;border-color:#bc4436}
+.tabs>div:nth-child(3){background:#e5d6e1}
+.tabs>div:nth-child(4){background:#e9dfe7}
+.tabs>div:nth-child(5){background:#f1e7e8}
+.loose-tab{background:#f3d8d2;border-color:#d6b9b3;color:#964d46}
+.swatches>span{border-color:#b5a8b833}

@@ -1,0 +1,1314 @@
+{
+  "name": "陈兴怡",
+  "englishName": "Xingyi Chen",
+  "email": "cxyamalia@gmail.com",
+  "github": "https://github.com/Amalia6767",
+  "linkedin": "https://www.linkedin.com/in/xingyi-chen-868b95191/",
+  "legacy": "https://amalia6767.github.io/xingyi/",
+  "updated": "2026-11-11",
+  "projects": [
+    {
+      "id": "aha",
+      "title": "Aha!",
+      "kind": "software",
+      "year": 2025,
+      "status": "已上线",
+      "summary": "把专业判断留在流程中，连接研究资料、内容结构与可编辑交付的策展 AI SaaS。",
+      "role": "创始人 · 产品定义、独立全栈开发、上线与迭代",
+      "body": [
+        {
+          "title": "产品问题",
+          "text": "策展中的资料、结构与文案彼此关联，需要反复修改。Aha! 将连续任务组织为八步人机协作流程，在关键洞察和框架节点由用户确认后再继续生成。"
+        },
+        {
+          "title": "本人贡献",
+          "text": "从用户研究、MVP 定义到 Node.js / Express 开发、模型 API 集成、用户认证、订阅与行为追踪，独立推进产品上线。"
+        },
+        {
+          "title": "成果与阶段",
+          "text": "累计获得 50+ 付费用户；覆盖五类用户画像，完成三轮内测迭代。产品持续迭代中。"
+        }
+      ],
+      "links": [
+        {
+          "label": "打开产品",
+          "url": "https://ahaidea.top/"
+        }
+      ],
+      "image": "assets/aha.jpg",
+      "tags": [
+        "AI",
+        "SaaS",
+        "产品",
+        "策展"
+      ],
+      "gallery": [
+        "assets/aha-output.jpg"
+      ],
+      "flow": [
+        "研究资料",
+        "专业判断",
+        "可编辑交付"
+      ],
+      "primary": {
+        "label": "打开项目网站",
+        "url": "https://ahaidea.top/",
+        "type": "website"
+      }
+    },
+    {
+      "id": "4d-curator",
+      "title": "4D Curator",
+      "kind": "spatial",
+      "year": 2026,
+      "status": "可操作研究原型 · v16 汇报",
+      "summary": "从空间、主题或作品出发，把尚未成形的策展想法转化为可共同查看、编辑与推敲的空间草案。",
+      "role": "产品定义 · 策展工作流 · 案例研究 · AI 辅助开发",
+      "body": [
+        {
+          "title": "纸面提案与真实空间之间",
+          "titleEn": "Between paper and space",
+          "text": "项目来自自己的策展工作：文字可以说明故事与预期感受，却不容易让团队同时看见作品的位置、观看关系和行进顺序。4D Curator 尝试提供一份可共同查看、修改的空间草案，让预览服务于策展判断。",
+          "textEn": "The project starts from my own curatorial work. A proposal can describe a story and an intended feeling, but spatial relationships and the visiting sequence are harder to discuss on paper. 4D Curator explores a shared, editable spatial draft that helps curators make decisions."
+        },
+        {
+          "title": "从任何一个未完成的部分开始",
+          "titleEn": "A workspace for unfinished ideas",
+          "text": "空间、主题与作品不必按固定顺序准备齐全。可以先带入平面图、照片和粗模，也可以从想讲述的主题，或作品图像、尺寸与展示需求开始。布置过程中反复修改，再尝试参观顺序、检查观众能够看见什么。",
+          "textEn": "Space, theme and objects are all possible starting points: plans, photos and a rough model; a story to share; or images, dimensions and display needs. The draft connects these inputs through spatial arrangement and audience flow, with room to revise any part.",
+          "figure": "assets/4d-v16/slide-03.jpg",
+          "caption": "工作流程 / Workflow · 原稿第 3 页；概念渲染与路线示意不是现场照片。"
+        },
+        {
+          "title": "在资料不完整时建立场地草模",
+          "titleEn": "Building from partial information",
+          "text": "以大馆 Duplex Studio 为案例，在实地测量前交叉比对两层平面图、官方资料、往期展览照片与 VR 读数；区分建筑本体和旧展陈，保留中庭、楼梯与楼层关系。模型随更可靠的资料继续修订。VR 手工读数与平面估算不等于现场勘测，早期 80% 目标也不是已测得的精度。",
+          "textEn": "The Duplex Studio study combines plans, official material, earlier exhibition photographs and manual VR readings before a site visit. Building elements are separated from previous displays, and the model remains open to revision. These readings are not a site survey; the early 80% planning target is not a measured accuracy result.",
+          "figure": "assets/4d-v16/slide-04.jpg",
+          "caption": "场地依据与建模 / Venue evidence · 原稿第 4 页。"
+        },
+        {
+          "title": "让同一件作品贯穿资料与空间",
+          "titleEn": "Shared records, shared coordinates",
+          "text": "“Entering a landscape” 以 Looking、Feeling、Entering 三种观看关系组织 12 个展示单元：11 项作品提案与 1 块阐释板。W01–W12 在资料卡、平面图和三维布置中沿用同一编号与当前坐标；作品图像、来源与展示资料保留可编辑。W02 是对徐冰作品的阐释，并非原作；借展与授权尚待确认。",
+          "textEn": "Entering a landscape is organised around Looking, Feeling and Entering. Its 12 selected units comprise 11 artwork proposals and one interpretation board. W01–W12 share records and current coordinates across web cards, plans and 3D placement. W02 is an interpretation of Xu Bing’s work, not the original. Loans and rights remain unconfirmed.",
+          "figure": "assets/4d-v16/slide-08.jpg",
+          "caption": "编号、平面与三维布置 / Shared coordinates · 原稿第 8 页；动线及最终出口仍需核实。"
+        },
+        {
+          "title": "由参考图走向一次可讨论的决定",
+          "titleEn": "From references to a spatial decision",
+          "text": "用户提供参考图，标注想保留与避免的内容，再确认空间意图、检查布置和多视角输出。当前记录来自可编辑的参考到模型流程，并非自动图像分析。原生三维视图与外部 AI 材质、光线预览分开呈现，避免把效果图当作实际模型或现场结果。",
+          "textEn": "Users supply references, record what to keep or avoid, confirm the intention and review the model. The current reference-to-model workflow is editable; automatic image understanding is not connected. Native model views and external AI material and light previews are presented separately.",
+          "figure": "assets/4d-v16/slide-10.jpg",
+          "caption": "原生模型与 AI 预览 / Model versus AI preview · 原稿第 10 页；均非现场照片。"
+        },
+        {
+          "title": "当前实现与下一步验证",
+          "titleEn": "What works, what is still open",
+          "text": "目前可用的部分包括 12 个展示单元及共享作品记录、可编辑的参考到模型流程、带编号的平面图、原生视角与本地草稿。自动视觉分析、AI 执行、照明与人群模拟仍未接通，场地校准、权限和用户测试继续推进。下一步将比较仅看平面图与加入空间预览的任务，观察策展人注意到什么、会修改什么。",
+          "textEn": "Working now: 12 selected units with shared artwork records, an editable reference-to-model workflow, numbered plans, native views and local drafts. Automatic visual analysis, AI execution, photometric and crowd simulations are not yet connected. The next study compares a plan-only task with a spatial preview and asks curators what they notice or change.",
+          "figure": "assets/4d-v16/slide-11.jpg",
+          "caption": "实现边界 / Current scope · 原稿第 11 页。"
+        }
+      ],
+      "links": [
+        {
+          "label": "完整演示文稿 / Full presentation · 12 pages",
+          "url": "assets/4d-curator-v16.pdf"
+        }
+      ],
+      "image": "assets/4d-curator-v16-cover.jpg",
+      "tags": [
+        "Three.js",
+        "空间交互",
+        "策展",
+        "研究"
+      ],
+      "gallery": [],
+      "flow": [
+        "空间 / 主题 / 作品",
+        "空间布置与修改",
+        "观众顺序与可见性"
+      ],
+      "primary": {
+        "url": "#/project/4d-curator",
+        "type": "case",
+        "label": "阅读项目介绍"
+      },
+      "presentation": {
+        "url": "assets/4d-curator-v16.pdf",
+        "pages": [
+          "assets/4d-v16/slide-01.jpg",
+          "assets/4d-v16/slide-02.jpg",
+          "assets/4d-v16/slide-03.jpg",
+          "assets/4d-v16/slide-04.jpg",
+          "assets/4d-v16/slide-05.jpg",
+          "assets/4d-v16/slide-06.jpg",
+          "assets/4d-v16/slide-07.jpg",
+          "assets/4d-v16/slide-08.jpg",
+          "assets/4d-v16/slide-09.jpg",
+          "assets/4d-v16/slide-10.jpg",
+          "assets/4d-v16/slide-11.jpg",
+          "assets/4d-v16/slide-12.jpg"
+        ]
+      }
+    },
+    {
+      "id": "curator-skills",
+      "title": "Curator Skills",
+      "kind": "software",
+      "year": 2026,
+      "status": "已开源",
+      "summary": "将专业工作拆成九个可组合技能包，连接输入、判断、生成与核查。",
+      "role": "专业工作流设计 · Skills 开发与质量控制",
+      "body": [
+        {
+          "title": "方法",
+          "text": "覆盖需求分析、主题推导、方案生产、PPT 结构与交付。为不同任务约定输入、步骤与可检查的输出。"
+        },
+        {
+          "title": "质量与复用",
+          "text": "使用来源标注、双轮核查和明确的中间状态，让专业判断与生成执行相互配合。"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub · 技能包",
+          "url": "https://github.com/Amalia6767/curator-skills"
+        }
+      ],
+      "image": "assets/skills.jpg",
+      "tags": [
+        "AI",
+        "Skills",
+        "工作流",
+        "开源"
+      ],
+      "gallery": [],
+      "flow": [
+        "任务输入",
+        "专业判断",
+        "核查交付"
+      ],
+      "primary": {
+        "label": "查看 GitHub",
+        "url": "https://github.com/Amalia6767/curator-skills",
+        "type": "github"
+      }
+    },
+    {
+      "id": "enginart",
+      "title": "Enginart",
+      "kind": "hardware",
+      "year": 2026,
+      "status": "概念与原型规划",
+      "summary": "网页创作界面与标准传感组件，让初学者把自己的作品变成能回应观众的交互体验。",
+      "role": "团队合作 · 市场、竞品、艺术内容、品牌与路演材料",
+      "body": [
+        {
+          "title": "产品系统",
+          "text": "以输入、规则、作品三步组织创作流程，结合标准传感组件与遥控器。TouchDesigner 和 AI 集成属于待验证的技术方向。"
+        },
+        {
+          "title": "本人贡献",
+          "text": "比较 Makey Makey、Phidgets、WIAnode 等方案，区分学生、教师与机构购买方，研究课程启动包、支持成本和复购路径，完成十页英文 pitch deck。"
+        },
+        {
+          "title": "团队与阶段",
+          "text": "与 Daniel Chun、Elif Gamze Dedeler 合作。Daniel 提供产品定位、STEM 套件经验及创业指导；Elif 负责 Arduino 原型与交互设计。当前为概念与原型规划，界面是设计概念，尚非运行 demo。"
+        }
+      ],
+      "links": [],
+      "image": "assets/eng.jpg",
+      "tags": [
+        "ArtTech",
+        "教育",
+        "商业研究",
+        "交互"
+      ],
+      "gallery": [
+        "assets/eng-system.jpg"
+      ],
+      "flow": [
+        "传感输入",
+        "映射规则",
+        "作品响应"
+      ],
+      "primary": {
+        "url": "#/project/enginart",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "lumipal",
+      "title": "Lumipal 光伴",
+      "kind": "hardware",
+      "year": 2026,
+      "status": "功能原型已实测",
+      "summary": "通过环境传感、屏幕表情与振动反馈，探索随身环境监测与克制提醒。",
+      "role": "品牌命名 · 硬件搭建 · 固件 · BLE 数据联调",
+      "body": [
+        {
+          "title": "本人贡献",
+          "text": "自学 ESP32-C3 与 MicroPython，完成选型采购、焊接接线，集成 LTR390、SHT40、振动模块与 ST7789 屏幕；设计采集、状态、滞回与冷却逻辑。"
+        },
+        {
+          "title": "实测进展",
+          "text": "已跑通传感、表情、振动、BLE 直连 iPhone 与小型锂电池整机供电。将电脑串口桥接迭代为蓝牙直连，网页可展示真实环境读数与连续趋势。"
+        },
+        {
+          "title": "团队分工",
+          "text": "HKUST MTLE 5110 团队项目。手机网页前端交互与 3D 打印由组员完成；本人负责硬件、固件与设备数据联调。"
+        },
+        {
+          "title": "继续验证",
+          "text": "推进整机收纳、功耗续航和试戴。UV 当前为原始信号与本次监测积分，标准 UVI 标定尚待完成。"
+        }
+      ],
+      "links": [
+        {
+          "label": "37 秒实机演示",
+          "url": "assets/lumipal-demo.mp4"
+        }
+      ],
+      "image": "assets/lumipal-product-board.jpg",
+      "tags": [
+        "ESP32",
+        "MicroPython",
+        "BLE",
+        "可穿戴"
+      ],
+      "gallery": [
+        "assets/lumi.jpg",
+        "assets/lumi-build.jpg",
+        "assets/lumi-ble.jpg",
+        "assets/lumi-ui.jpg"
+      ],
+      "video": "assets/lumipal-demo.mp4",
+      "flow": [
+        "环境采集",
+        "状态判断",
+        "表情与振动"
+      ],
+      "primary": {
+        "url": "#/project/lumipal",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "wodue",
+      "title": "我Due! / WoDue",
+      "kind": "software",
+      "year": 2026,
+      "status": "已公开发布",
+      "summary": "从自己的日程需求出发，构建日历、提醒、专注与长期项目的原生 macOS 应用。",
+      "role": "独立产品定义 · 交互设计 · AI 辅助开发与发布",
+      "body": [
+        {
+          "title": "构建",
+          "text": "使用 SwiftUI / AppKit 连接日历、提醒、桌面便签、专注和长期项目；自主推进编码、调试、品牌与交互迭代。"
+        },
+        {
+          "title": "交付",
+          "text": "已公开源代码和安装包，支持继续依据真实使用需求迭代。"
+        },
+        {
+          "title": "视觉与交互迭代",
+          "text": "以“今日节奏”组织当下任务、时间分配与下一节点，围绕实际使用继续调整信息层级与交互。图示为改版设计提案。"
+        }
+      ],
+      "links": [
+        {
+          "label": "源码与安装",
+          "url": "https://github.com/Amalia6767/wodue"
+        }
+      ],
+      "image": "assets/wodue-design.png",
+      "tags": [
+        "SwiftUI",
+        "macOS",
+        "产品",
+        "原生应用"
+      ],
+      "gallery": [
+        "assets/wodue-design.png"
+      ],
+      "flow": [
+        "日程与提醒",
+        "当下专注",
+        "长期项目"
+      ],
+      "primary": {
+        "label": "查看 GitHub",
+        "url": "https://github.com/Amalia6767/wodue",
+        "type": "github"
+      }
+    },
+    {
+      "id": "rujuan",
+      "title": "入卷：千里江山",
+      "kind": "spatial",
+      "year": 2026,
+      "status": "已公开可玩",
+      "summary": "将山水叙事、三维资产与互动体验结合，做成可以在浏览器里探索的作品。",
+      "role": "概念 · 叙事 · 交互设计 · AI 辅助游戏开发",
+      "body": [
+        {
+          "title": "实践",
+          "text": "连接 Three.js、AI 图像与 3D 资产、Blender 和 Mixamo，完成公开可玩的互动游戏。"
+        },
+        {
+          "title": "迭代",
+          "text": "依据试玩反馈修改提示、引导与流程，将创意表达转为用户可以操作的体验。"
+        }
+      ],
+      "links": [
+        {
+          "label": "公开试玩",
+          "url": "https://amalia6767.github.io/rujuan-qianli/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Amalia6767/rujuan-qianli"
+        }
+      ],
+      "image": "assets/rujuan.jpg",
+      "tags": [
+        "Three.js",
+        "游戏",
+        "叙事",
+        "AI 资产"
+      ],
+      "gallery": [
+        "assets/rujuan-landscape.jpg"
+      ],
+      "flow": [
+        "山水叙事",
+        "三维场景",
+        "交互探索"
+      ],
+      "primary": {
+        "label": "打开项目网站",
+        "url": "https://amalia6767.github.io/rujuan-qianli/",
+        "type": "website"
+      }
+    },
+    {
+      "id": "reading-garden",
+      "title": "Reading is a Garden",
+      "kind": "software",
+      "year": 2026,
+      "status": "已开源",
+      "summary": "将论文拆成可持续阅读的小节，通过费曼复述与生长的花园，让阅读成果可见、可回访。",
+      "role": "Agent 原型 · 工具调用与来源记录",
+      "body": [
+        {
+          "title": "问题：如何让人愿意继续读",
+          "text": "项目从论文阅读难以持续的个人经验出发。关注的既是读懂一篇论文，也包括读完后是否愿意继续打开下一篇。"
+        },
+        {
+          "title": "体验：阅读成为花园的养分",
+          "text": "论文按小节阅读，由园丁 Agent 解释，再通过费曼三问让读者用自己的话复述。已读内容沉淀为可回访的笔记，植物的生长与阅读进度关联。"
+        },
+        {
+          "title": "实现：让 Agent 的过程可见",
+          "text": "手写 Function Calling 循环和 MCP 客户端，连接论文搜索、下载、解析与阅读记录。工具调用保留日志；搜索结果和 PDF 文字层检查用于约束来源。"
+        },
+        {
+          "title": "可视化与边界",
+          "text": "独立 HTML 与 Canvas 构成可离线打开的花园。浏览器直接拖入 PDF 的完整流程，以及知识图谱式布局，仍属于 README 中的后续方向。"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub · 阅读 Agent",
+          "url": "https://github.com/Amalia6767/reading-is-a-garden"
+        },
+        {
+          "label": "项目设计与实现记录",
+          "url": "https://github.com/Amalia6767/reading-is-a-garden/blob/main/README.md"
+        }
+      ],
+      "image": "assets/reading-garden.png",
+      "tags": [
+        "Agent",
+        "MCP",
+        "阅读",
+        "工具调用"
+      ],
+      "gallery": [
+        "assets/reading-garden.png"
+      ],
+      "flow": [
+        "阅读一瓣",
+        "费曼复述",
+        "花园生长"
+      ],
+      "primary": {
+        "label": "查看 GitHub",
+        "url": "https://github.com/Amalia6767/reading-is-a-garden",
+        "type": "github"
+      },
+      "imageSource": "https://github.com/Amalia6767/reading-is-a-garden/blob/main/docs/截屏2026-07-08%2013.56.09.png"
+    },
+    {
+      "id": "pillow-reader",
+      "title": "枕边翻页 / Pillow Reader",
+      "kind": "software",
+      "year": 2026,
+      "status": "交互原型",
+      "summary": "用本地视觉识别面部动作，探索躺着阅读时更轻松的翻页方式。",
+      "role": "需求定义 · 浏览器扩展 · 视觉交互与调试",
+      "body": [
+        {
+          "title": "设计与实现",
+          "text": "采用 MediaPipe 本地视觉识别，围绕校准、冷却和防误触设计状态与反馈，完成浏览器扩展原型。"
+        },
+        {
+          "title": "当前阶段",
+          "text": "真实设备和不同使用条件下的鲁棒性继续验证。"
+        },
+        {
+          "title": "动作与反馈设计",
+          "text": "通过闭眼后睁开或张嘴后合上的持续动作翻页；设计中性校准、触发阈值、冷却间隔以及短促眨眼、丢失人脸时的取消逻辑。"
+        },
+        {
+          "title": "使用边界",
+          "text": "当前是面向电脑微信读书网页版的实验性扩展。摄像头识别在本机完成，控制窗需要保持可见；不同姿势和光线下的识别稳定性继续验证。"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub · 原型",
+          "url": "https://github.com/Amalia6767/pillow-reader"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "MediaPipe",
+        "视觉交互",
+        "浏览器扩展"
+      ],
+      "gallery": [],
+      "flow": [
+        "中性校准",
+        "动作识别",
+        "防误触翻页"
+      ],
+      "primary": {
+        "label": "查看 GitHub",
+        "url": "https://github.com/Amalia6767/pillow-reader",
+        "type": "github"
+      }
+    },
+    {
+      "id": "coursemap",
+      "title": "CourseMap AI",
+      "kind": "software",
+      "year": 2026,
+      "status": "本地网页版预览",
+      "summary": "将动态偏好、硬约束与多目标方案比较用于课程决策探索。",
+      "role": "产品与决策原型",
+      "body": [
+        {
+          "title": "问题",
+          "text": "课程规划往往假定学生已知道自己想学什么。这个项目将起点提前，让偏好在课程探索和方案比较中逐步形成。"
+        },
+        {
+          "title": "工作流",
+          "text": "发现 → 探索 → 组合 → 优化 → 决策。将时间冲突等确定性约束与能力覆盖、重复度和边际价值区分处理，输出多个可解释的 Pareto 候选方案。"
+        },
+        {
+          "title": "当前交付",
+          "text": "公开仓库提供普通网页、AI 助手 Skill 和离线 Python 三种入口。浏览器版本可使用虚构演示数据、导入 CSV/JSON 并导出结果。"
+        },
+        {
+          "title": "范围",
+          "text": "学校专用数据适配器仍在后续计划中。系统生成候选方案与核验清单，不代替学校官方选课、资格核查或审批。"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Amalia6767/coursemap-ai"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "决策",
+        "AI",
+        "研究"
+      ],
+      "gallery": [],
+      "flow": [
+        "发现课程",
+        "偏好探索",
+        "组合比较"
+      ],
+      "primary": {
+        "label": "查看 GitHub",
+        "url": "https://github.com/Amalia6767/coursemap-ai",
+        "type": "github"
+      }
+    },
+    {
+      "id": "minimind",
+      "title": "MiniMind 模型训练实践",
+      "kind": "software",
+      "year": 2026,
+      "status": "训练链路实践",
+      "summary": "通过预训练与监督微调实践，理解数据、训练过程与模型产物之间的关系。",
+      "role": "数据处理 · 训练配置与运行观察",
+      "body": [
+        {
+          "title": "实践范围",
+          "text": "基于 MiniMind 跑通 Pre-training 与 SFT 链路，完成数据处理、Checkpoint 与 Loss 监控。"
+        }
+      ],
+      "links": [],
+      "image": null,
+      "tags": [
+        "LLM",
+        "模型训练",
+        "Python"
+      ],
+      "gallery": [],
+      "flow": [
+        "数据处理",
+        "Pre-training",
+        "SFT"
+      ],
+      "primary": {
+        "url": "#/project/minimind",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "metamuse-map",
+      "title": "遇见缪斯 / MetaMuse",
+      "kind": "research",
+      "year": 2022,
+      "status": "数字人文项目",
+      "summary": "基于 WebGIS 的艺术互动地图，把艺术活动、个人路线与观众反馈连接起来。",
+      "role": "项目组织 · 艺术管理与数字人文研究",
+      "body": [
+        {
+          "title": "项目方向",
+          "text": "通过艺术活动描述和地图位置组织城市中的艺术信息，探索个性化参观路线、活动评论和观众行为研究。"
+        },
+        {
+          "title": "延续与来源",
+          "text": "早期网页、地图界面与工作过程保留在旧站。旧站同时记录了数字人文研究与团队组织背景。"
+        }
+      ],
+      "links": [
+        {
+          "label": "旧站项目与图集",
+          "url": "https://amalia6767.github.io/xingyi/yu-jian-mou-si-metamuseart-interactive-map.html"
+        },
+        {
+          "label": "早期地图入口",
+          "url": "https://9m2u6d.csb.app/"
+        },
+        {
+          "label": "Story Map",
+          "url": "https://arcg.is/0a1vre"
+        }
+      ],
+      "image": "assets/metamuse-map.jpg",
+      "tags": [
+        "WebGIS",
+        "地图",
+        "观众研究",
+        "数字人文"
+      ],
+      "gallery": [
+        "assets/map-process.jpg"
+      ],
+      "flow": [
+        "WebGIS",
+        "地图",
+        "观众研究"
+      ],
+      "primary": {
+        "url": "#/project/metamuse-map",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "metamuse-roblox",
+      "title": "METAMUSE · Museum in Metaverse",
+      "kind": "spatial",
+      "year": 2021,
+      "status": "早期虚拟博物馆",
+      "summary": "在 Roblox 中探索虚拟展览与游戏化艺术教育。",
+      "role": "设计者 · 虚拟博物馆与互动体验",
+      "body": [
+        {
+          "title": "早期实践",
+          "text": "以 Roblox 为平台设计虚拟博物馆，将展览与游戏化结合。该项目在 2021 年开展，旧站于 2022 年发布介绍与演示。"
+        }
+      ],
+      "links": [
+        {
+          "label": "Roblox",
+          "url": "https://www.roblox.com/games/8006433579/METAMUSE"
+        },
+        {
+          "label": "演示视频",
+          "url": "https://www.youtube.com/watch?v=tdWyvZpPilU"
+        },
+        {
+          "label": "旧站图集",
+          "url": "https://amalia6767.github.io/xingyi/metamuse-a-museum-in-metaverse.html"
+        }
+      ],
+      "image": "assets/metamuse-museum.jpg",
+      "tags": [
+        "Roblox",
+        "虚拟博物馆",
+        "游戏化"
+      ],
+      "gallery": [],
+      "flow": [
+        "Roblox",
+        "虚拟博物馆",
+        "游戏化"
+      ],
+      "primary": {
+        "url": "#/project/metamuse-roblox",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "virtual-exhibition",
+      "title": "We Are All Migrators",
+      "kind": "spatial",
+      "year": 2022,
+      "status": "虚拟展览",
+      "summary": "围绕原住民艺术中的神话、信仰与力量，组织线上展览的叙事与空间体验。",
+      "role": "策展与虚拟展览设计",
+      "body": [
+        {
+          "title": "展览",
+          "text": "WE ARE ALL MIGRATORS: THE MYTH, FAITH AND POWER IN ABORIGINE ART。结合艺术研究与线上展览设计，探索内容如何通过虚拟空间被观看。"
+        }
+      ],
+      "links": [
+        {
+          "label": "展览介绍与图集",
+          "url": "https://amalia6767.github.io/xingyi/virtual-exhibition-of-aborigine-art.html"
+        },
+        {
+          "label": "视频演示",
+          "url": "https://www.youtube.com/watch?v=f0UGJpFG87M"
+        }
+      ],
+      "image": "assets/virtual-exhibition.jpg",
+      "tags": [
+        "虚拟展览",
+        "艺术研究",
+        "策展"
+      ],
+      "gallery": [],
+      "flow": [
+        "虚拟展览",
+        "艺术研究",
+        "策展"
+      ],
+      "primary": {
+        "url": "#/project/virtual-exhibition",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "ucca",
+      "title": "UCCA 观众体验研究",
+      "kind": "research",
+      "year": 2022,
+      "status": "研究文章",
+      "summary": "通过大众点评评论的文本分析，研究疫情前后观众关注与机构策略的变化。",
+      "role": "研究者 · 数据整理、文本分析与解释",
+      "body": [
+        {
+          "title": "问题与方法",
+          "text": "以 UCCA 为案例，整理大众点评观众评论，通过 OpenRefine 清洗、Voyant 文本分析与语境阅读，比较疫情前后的观众关注。"
+        },
+        {
+          "title": "研究材料",
+          "text": "研究记录整理 3,178 条评论，并保留 3,154 条有效评论；分析词频、票价相关表达及体验变化。完整方法、图表和限制保留在原文。"
+        }
+      ],
+      "links": [
+        {
+          "label": "完整研究文章",
+          "url": "https://amalia6767.github.io/xingyi/web-text-analysis-based-on-dianpingcom-a-comparative-study-of-the-visitor-experience-in-ucca-center-for-contemporary-art-before-and-after-covid-19.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "文本分析",
+        "观众研究",
+        "Voyant",
+        "OpenRefine"
+      ],
+      "gallery": [],
+      "flow": [
+        "评论清洗",
+        "文本分析",
+        "语境解释"
+      ],
+      "primary": {
+        "url": "#/project/ucca",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "open-agenda",
+      "title": "开放议程与数字人文",
+      "kind": "research",
+      "year": 2024,
+      "status": "合著文章",
+      "summary": "通过访谈与文献讨论开放科学、数字人文及 AI 时代的研究与知识分享。",
+      "role": "合著者 · 通讯作者（按原文署名）",
+      "body": [
+        {
+          "title": "文章",
+          "text": "Open Agenda and Digital Humanities，署名 Simon Mahony、Xingyi Chen、Puyu Wang。文章通过三次深度访谈与比较讨论，研究开放、协作、分享和 AI 对数字人文的影响。"
+        },
+        {
+          "title": "来源",
+          "text": "完整英文稿与作者说明收录于旧站。出版信息以原始文章和后续记录为准。"
+        }
+      ],
+      "links": [
+        {
+          "label": "阅读完整文章",
+          "url": "https://amalia6767.github.io/xingyi/journal-or-open-agenda-and-digital-humanities.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "写作",
+        "数字人文",
+        "开放科学",
+        "访谈"
+      ],
+      "gallery": [],
+      "flow": [
+        "写作",
+        "数字人文",
+        "开放科学"
+      ],
+      "primary": {
+        "url": "#/project/open-agenda",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "tech-babel",
+      "title": "TECH BABEL",
+      "kind": "spatial",
+      "year": 2022,
+      "status": "数字艺术作品",
+      "summary": "以实验性数字作品讨论技术与人文之间的关系。",
+      "role": "作品创作者",
+      "body": [
+        {
+          "title": "作品",
+          "text": "作品于 2022 年收录于由 Annja Neumann 主持、与 Cambridge Digital Humanities 相关的 FAUST SHOP 项目。旧站简历保留了作品与项目入口。"
+        }
+      ],
+      "links": [
+        {
+          "label": "作品页面",
+          "url": "https://www.faust-shop.org/tech-babel/"
+        },
+        {
+          "label": "旧站记录",
+          "url": "https://amalia6767.github.io/xingyi/thanks-for-knowing-me.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "数字艺术",
+        "技术与人文",
+        "创作"
+      ],
+      "gallery": [],
+      "flow": [
+        "数字艺术",
+        "技术与人文",
+        "创作"
+      ],
+      "primary": {
+        "url": "#/project/tech-babel",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "palace-of-art",
+      "title": "艺术殿堂：最具影响力的100位画家",
+      "kind": "research",
+      "year": 2020,
+      "status": "出版物",
+      "summary": "从文艺复兴到后现代的艺术史普及写作。",
+      "role": "合著者",
+      "body": [
+        {
+          "title": "出版",
+          "text": "《艺术殿堂：最具影响力的100位画家（文艺复兴—后现代）》，北京工艺美术出版社，2020。ISBN 9787514017298。个人参与以合著者表述。"
+        }
+      ],
+      "links": [
+        {
+          "label": "旧站出版记录",
+          "url": "https://amalia6767.github.io/xingyi/thanks-for-knowing-me.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "出版",
+        "艺术史",
+        "写作"
+      ],
+      "gallery": [],
+      "flow": [
+        "出版",
+        "艺术史",
+        "写作"
+      ],
+      "primary": {
+        "url": "#/project/palace-of-art",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "narkissos",
+      "title": "Shadow of Narkissos",
+      "kind": "spatial",
+      "year": 2021,
+      "status": "影像艺术展览",
+      "summary": "围绕影像作品开展的早期策展实践。",
+      "role": "策展人",
+      "body": [
+        {
+          "title": "记录",
+          "text": "2021 年 6 月的影像艺术展览策展经历，旧站简历保留了展览介绍与线上版本入口。"
+        }
+      ],
+      "links": [
+        {
+          "label": "旧站展览记录",
+          "url": "https://amalia6767.github.io/xingyi/thanks-for-knowing-me.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "策展",
+        "影像艺术"
+      ],
+      "gallery": [],
+      "flow": [
+        "策展",
+        "影像艺术"
+      ],
+      "primary": {
+        "url": "#/project/narkissos",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "born-purple",
+      "title": "Born in Purple",
+      "kind": "spatial",
+      "year": 2021,
+      "status": "BioArt 项目",
+      "summary": "以 Tyrian purple 为主题的生物艺术策展实践。",
+      "role": "策展人",
+      "body": [
+        {
+          "title": "记录",
+          "text": "2021 年 12 月的 Tyrian purple BioArt 项目。旧站保留了本人策展经历记录。"
+        }
+      ],
+      "links": [
+        {
+          "label": "旧站展览记录",
+          "url": "https://amalia6767.github.io/xingyi/thanks-for-knowing-me.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "BioArt",
+        "策展",
+        "跨学科"
+      ],
+      "gallery": [],
+      "flow": [
+        "BioArt",
+        "策展",
+        "跨学科"
+      ],
+      "primary": {
+        "url": "#/project/born-purple",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "guangxi",
+      "title": "广西规划馆",
+      "kind": "experience",
+      "year": 2024,
+      "status": "投标方案中标",
+      "summary": "以“自然、人文、发展、未来”组织广西叙事，将区域资料、受众需求、展陈分区与参观动线转为完整提案。",
+      "role": "丝路视觉 · 主案策划参与投标方案；效果图为团队设计成果",
+      "body": [
+        {
+          "title": "项目定位与本人参与",
+          "titleEn": "Context and contribution",
+          "text": "以综合性城市展览馆的定位，连接广西的自然资源、人文历史、文旅融合与未来规划。本人参与研究、策划篇、叙事结构与方案协作，将政策、历史及地方资源组织为展陈内容；空间设计、视觉与效果图作为团队方案展示。",
+          "textEn": "The proposal connects Guangxi’s landscape, cultural history, tourism and future planning. My contribution covers research, content planning, narrative structure and proposal collaboration. Spatial design and renderings are presented as team work.",
+          "figure": "assets/guangxi-proposal/page-001.jpg",
+          "caption": "项目方案封面 · 团队方案原稿第 1 页 / Team proposal"
+        },
+        {
+          "title": "从不同受众建立展示重点",
+          "titleEn": "Audience-led planning",
+          "text": "方案区分政府领导、本地居民、外来游客与国际友人：分别回应发展认知、文化认同、旅游体验与跨文化交流。展示内容由此兼顾战略信息、地方故事与可进入的体验，而非只罗列资源。",
+          "textEn": "The audience study distinguishes government visitors, local residents, tourists and international visitors. Their different interests inform the balance between strategic information, local stories and visitor experience.",
+          "figure": "assets/guangxi-proposal/page-008.jpg",
+          "caption": "受众分析 · 团队方案原稿第 8 页 / Team proposal"
+        },
+        {
+          "title": "两厅六章的叙事框架",
+          "titleEn": "Two halls, six chapters",
+          "text": "以概况厅“天赋其禀 · 人文其成”和规划厅“向新而行 · 向智而生”组织内容，各占方案叙事的一半。六章依次为寻根因本、山海交响、风骨为铭、融汇山海、擘画蓝图与智绘广西，把自然、人文、发展、未来连接成连续叙事。",
+          "textEn": "The overview and planning halls each account for half of the proposed narrative. Six chapters connect historical roots, landscape, people, cultural tourism, planning and an AI-enabled future.",
+          "figure": "assets/guangxi-proposal/page-015.jpg",
+          "caption": "策展大纲 · 团队方案原稿第 15 页 / Team proposal"
+        },
+        {
+          "title": "让内容结构进入空间",
+          "titleEn": "From narrative to spatial organisation",
+          "text": "六章内容映射至展陈布局，使历史、人文、文旅融合和规划展示形成有先后与过渡的空间关系。页面保留分区图和代表性效果图，用于说明团队如何把策划结构转为空间提案。",
+          "textEn": "The six chapters are mapped onto the exhibition layout, creating transitions between history, cultural identity, tourism and planning. Zoning diagrams and renderings show how the team translates the narrative into a spatial proposal.",
+          "figure": "assets/guangxi-proposal/page-021.jpg",
+          "caption": "空间布局 · 团队方案原稿第 21 页 / Team proposal"
+        },
+        {
+          "title": "为不同访问任务安排动线",
+          "titleEn": "Two proposed visitor routes",
+          "text": "方案给出两条不同节奏的路径：政务领导动线约 240 米、预计 20–30 分钟；普通游客动线约 460 米、预计 60–90 分钟。这些是提案中的规划值，用于比较参观任务与内容深度，并非运营实测数据。",
+          "textEn": "The proposal specifies a government-visitor route of about 240 m and 20–30 minutes, and a public route of about 460 m and 60–90 minutes. These are planning estimates, not measured operational results.",
+          "figure": "assets/guangxi-proposal/page-022.jpg",
+          "caption": "政务领导动线；公众动线见完整原稿第 23 页 · 团队方案原稿第 22 页 / Team proposal"
+        },
+        {
+          "title": "方案成果与资料范围",
+          "titleEn": "Outcome and source material",
+          "text": "此前参与的投标方案中标。本页补充的是现有 32 页方案资料，其中包含 2025 年政策与规划内容，用于呈现项目的策划方法和后续修订材料。图中呈现的是团队设计提案，不等同于已建成现场。",
+          "textEn": "The tender proposal I participated in was awarded. This page includes a 32-page source deck with 2025 planning references to document the approach and revision material. The images show a team design proposal, not completed-site photography.",
+          "figure": "assets/guangxi-proposal/page-024.jpg",
+          "caption": "寻根因本 · 代表性效果图 · 团队方案原稿第 24 页 / Team proposal"
+        }
+      ],
+      "links": [
+        {
+          "label": "完整方案 PDF / Full proposal · 32 pages",
+          "url": "assets/guangxi-proposal.pdf"
+        }
+      ],
+      "image": "assets/guangxi.jpg",
+      "tags": [
+        "展陈",
+        "团队协作",
+        "专业交付"
+      ],
+      "gallery": [],
+      "dateNote": "职业阶段项目 · 含 2025 修订方案",
+      "flow": [
+        "资源与受众研究",
+        "两厅六章叙事",
+        "分区与双动线"
+      ],
+      "primary": {
+        "url": "#/project/guangxi",
+        "type": "case",
+        "label": "阅读项目介绍"
+      },
+      "presentation": {
+        "url": "assets/guangxi-proposal.pdf",
+        "total": 32,
+        "pageNumbers": [
+          1,
+          8,
+          15,
+          21,
+          22,
+          23,
+          24,
+          29
+        ],
+        "pages": [
+          "assets/guangxi-proposal/page-001.jpg",
+          "assets/guangxi-proposal/page-008.jpg",
+          "assets/guangxi-proposal/page-015.jpg",
+          "assets/guangxi-proposal/page-021.jpg",
+          "assets/guangxi-proposal/page-022.jpg",
+          "assets/guangxi-proposal/page-023.jpg",
+          "assets/guangxi-proposal/page-024.jpg",
+          "assets/guangxi-proposal/page-029.jpg"
+        ],
+        "cover": "assets/guangxi-proposal/page-001.jpg",
+        "caption": "32 页方案资料 · 2025 修订内容 · 团队成果",
+        "previewLabel": "展开 8 页精选原稿 / Selected slides · 8 of 32"
+      }
+    },
+    {
+      "id": "singapore-army",
+      "title": "新加坡陆军博物馆 / Army Museum of Singapore",
+      "kind": "experience",
+      "year": 2024,
+      "status": "国际竞标方案",
+      "summary": "参与国际竞标方案，以 Vigour、Pride、Honour 串联陆军历史、当代能力与观众体验，连接策划、空间与参观活动。",
+      "role": "丝路视觉 · 策划篇、主题表达与方案协作；空间和效果图为团队成果",
+      "body": [
+        {
+          "title": "项目背景与本人参与",
+          "titleEn": "Context and contribution",
+          "text": "参与 Army Museum of Singapore 的国际竞标方案，主要贡献为策划篇、主题表达与内容组织，并与空间、交互和视觉方案协同。原稿包含设计研究、主题发展、展区方案与参观活动四个层面；效果图与具体空间设计作为团队成果呈现。",
+          "textEn": "I contributed content planning, thematic expression and proposal collaboration to an international tender for the Army Museum of Singapore. The team proposal spans design research, concept development, exhibition design and visitor programmes.",
+          "figure": "assets/singapore-proposal/page-001.jpg",
+          "caption": "国际竞标方案封面 · 团队方案原稿第 1 页 / Team proposal"
+        },
+        {
+          "title": "研究如何转化为设计原则",
+          "titleEn": "Research into design principles",
+          "text": "方案从场地、同类博物馆与受众研究出发，提出信息有效性、标志性空间、模块化、多功能、安全与无障碍、可持续性及多媒体成本平衡等原则。它们共同约束内容表达与体验设计，而不是只追求技术展示。",
+          "textEn": "Site, precedent and audience research inform principles of clear information, distinctive space, modularity, flexibility, accessibility, sustainability and balanced multimedia costs.",
+          "figure": "assets/singapore-proposal/page-014.jpg",
+          "caption": "项目愿景；研究原则见完整原稿第 7–12 页 · 团队方案原稿第 14 页 / Team proposal"
+        },
+        {
+          "title": "主题与四类核心体验",
+          "titleEn": "Theme and four core experiences",
+          "text": "策划以 Vigour、Pride、Honour 组织主题表达。核心体验覆盖陆军历史、军队现代化、专业部队行动体验与 Object Theatre，并与入口装置、军旗及仪式展廊等空间形成完整参观叙事。",
+          "textEn": "Vigour, Pride and Honour structure the thematic expression. Four core experiences cover army history, modernisation, professional operations and an Object Theatre, supported by entrance, installation and ceremonial spaces.",
+          "figure": "assets/singapore-proposal/page-022.jpg",
+          "caption": "四类核心展区 · 团队方案原稿第 22 页 / Team proposal"
+        },
+        {
+          "title": "不同参观路径与空间节奏",
+          "titleEn": "Routes and spatial rhythm",
+          "text": "方案区分主要、次要及 VIP 路径，并通过线性引导、向心聚焦和扩散式布局组织不同展区。动线图与空间方案一起呈现，说明观众如何在历史阅读、多媒体展示和沉浸体验之间转换。",
+          "textEn": "Main, secondary and VIP routes are differentiated. Linear, centripetal and diffused layouts create different rhythms across historical, multimedia and immersive spaces.",
+          "figure": "assets/singapore-proposal/page-029.jpg",
+          "caption": "三类参观动线 · 团队方案原稿第 29 页 / Team proposal"
+        },
+        {
+          "title": "展区表达与团队设计",
+          "titleEn": "Exhibition and team design",
+          "text": "历史区通过分期单元、档案影像及老兵叙述组织内容；现代化展区以多媒体装置形成集中展示；Object Theatre 在提案中结合影像、机械与多感官效果。相关图像用于说明方案意图，不能视作已建成展馆或已实施技术。",
+          "textEn": "Period-based displays, archives and veteran narratives structure the history zone. Multimedia installations focus the modernisation zone, while the proposed Object Theatre combines film, mechanical systems and multisensory effects. These are proposal intentions, not evidence of completed implementation.",
+          "figure": "assets/singapore-proposal/page-040.jpg",
+          "caption": "陆军历史区 · 团队效果图 · 团队方案原稿第 40 页 / Team proposal"
+        },
+        {
+          "title": "把参观延伸为活动",
+          "titleEn": "Visitor programmes beyond the gallery",
+          "text": "面向家庭、学校及服役群体设计不同参与方式，并提出 RFID 纪念徽章串联领取、任务、职业解锁与纪念反馈等环节，让参观体验延伸为可持续参与的活动。国际竞标未中标；本页完整保留提案阶段与团队署名边界。",
+          "textEn": "Visitor programmes address families, schools and service personnel. A proposed RFID souvenir badge connects collection, tasks, role exploration and take-home memories. The international bid was unsuccessful; this page presents proposal-stage team work.",
+          "figure": "assets/singapore-proposal/page-092.jpg",
+          "caption": "RFID 纪念徽章与参观任务 · 团队方案原稿第 92 页 / Team proposal"
+        }
+      ],
+      "links": [
+        {
+          "label": "完整竞标方案 PDF / Full proposal · 102 pages",
+          "url": "assets/singapore-proposal.pdf"
+        },
+        {
+          "label": "旧站项目与图集",
+          "url": "https://amalia6767.github.io/xingyi/museum-curation-or-army-museum-of-singapore.html"
+        }
+      ],
+      "image": "assets/singapore-proposal/page-040.jpg",
+      "tags": [
+        "展陈",
+        "国际竞标",
+        "内容研究"
+      ],
+      "gallery": [],
+      "dateNote": "职业阶段项目 · 2023—2026",
+      "flow": [
+        "受众与案例研究",
+        "主题及展区策划",
+        "动线与体验活动"
+      ],
+      "primary": {
+        "url": "#/project/singapore-army",
+        "type": "case",
+        "label": "阅读项目介绍"
+      },
+      "bookTitle": "新加坡陆军博物馆",
+      "presentation": {
+        "url": "assets/singapore-proposal.pdf",
+        "total": 102,
+        "pageNumbers": [
+          1,
+          14,
+          18,
+          22,
+          29,
+          40,
+          53,
+          69,
+          89,
+          92
+        ],
+        "pages": [
+          "assets/singapore-proposal/page-001.jpg",
+          "assets/singapore-proposal/page-014.jpg",
+          "assets/singapore-proposal/page-018.jpg",
+          "assets/singapore-proposal/page-022.jpg",
+          "assets/singapore-proposal/page-029.jpg",
+          "assets/singapore-proposal/page-040.jpg",
+          "assets/singapore-proposal/page-053.jpg",
+          "assets/singapore-proposal/page-069.jpg",
+          "assets/singapore-proposal/page-089.jpg",
+          "assets/singapore-proposal/page-092.jpg"
+        ],
+        "cover": "assets/singapore-proposal/page-001.jpg",
+        "caption": "102 页国际竞标方案 · 团队设计成果",
+        "previewLabel": "展开 10 页精选原稿 / Selected slides · 10 of 102"
+      }
+    },
+    {
+      "id": "tada",
+      "title": "Tada / Maze AI",
+      "kind": "experience",
+      "year": 2026,
+      "status": "产品实习 · 已结束",
+      "summary": "围绕语音输入、推荐与地图内容，积累真实会话驱动的产品分析与交付经验。",
+      "role": "AI 产品实习生兼产品设计 · 2026.07—2026.10",
+      "body": [
+        {
+          "title": "产品与数据",
+          "text": "分析 1,309 次 ASR 会话，建立评估框架与 S0–S7 状态机；清洗复核 459 条有效会话，配置 202 条旅游 SUG。"
+        },
+        {
+          "title": "交付",
+          "text": "推进地图系列发布、Figma SOP 与分享、阅读、下载漏斗及归因验证方案。"
+        }
+      ],
+      "links": [],
+      "image": null,
+      "tags": [
+        "AI 产品",
+        "状态机",
+        "数据分析",
+        "实习"
+      ],
+      "gallery": [],
+      "flow": [
+        "会话分析",
+        "状态建模",
+        "交付评估"
+      ],
+      "primary": {
+        "url": "#/project/tada",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    },
+    {
+      "id": "humanities-essay",
+      "title": "Being a Loving Resistance Fighter",
+      "kind": "research",
+      "year": 2022,
+      "status": "个人文章",
+      "summary": "一篇关于技术目的、观众需求与数字人文学习路径的早期思考。",
+      "role": "写作者",
+      "body": [
+        {
+          "title": "文章",
+          "text": "回顾虚拟展览、数据研究与数字工具学习，讨论以人的需求确定技术用途，并通过反思和迭代调整实践。"
+        }
+      ],
+      "links": [
+        {
+          "label": "阅读原文",
+          "url": "https://amalia6767.github.io/xingyi/aspiration-for-digital-humanities.html"
+        }
+      ],
+      "image": null,
+      "tags": [
+        "写作",
+        "数字人文",
+        "反思"
+      ],
+      "gallery": [],
+      "flow": [
+        "写作",
+        "数字人文",
+        "反思"
+      ],
+      "primary": {
+        "url": "#/project/humanities-essay",
+        "type": "case",
+        "label": "阅读项目介绍"
+      }
+    }
+  ],
+  "featured": [
+    "4d-curator",
+    "lumipal",
+    "aha",
+    "enginart"
+  ],
+  "collections": {
+    "hardware": {
+      "title": "硬件与创业精选",
+      "ids": [
+        "lumipal",
+        "enginart",
+        "aha",
+        "curator-skills"
+      ]
+    },
+    "software": {
+      "title": "AI 软件与产品精选",
+      "ids": [
+        "aha",
+        "wodue",
+        "curator-skills",
+        "reading-garden",
+        "pillow-reader"
+      ]
+    },
+    "research": {
+      "title": "研究与艺术科技精选",
+      "ids": [
+        "4d-curator",
+        "metamuse-map",
+        "ucca",
+        "open-agenda",
+        "rujuan"
+      ]
+    }
+  }
+}

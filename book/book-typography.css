@@ -1,0 +1,99 @@
+/* Two-column book index: modest type, aligned rows and quiet supporting text.
+   The physical trim, cover and complete archive retain their established design. */
+.opening[data-act=chapter] .page {
+  font-family: 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.opening[data-act=chapter] .chapter-question {
+  font-size: 26px !important;
+  font-weight: 500;
+  line-height: 1.35 !important;
+  letter-spacing: .01em;
+  margin: 20px 0 11px !important;
+}
+.opening[data-act=chapter] .chapter-question small {
+  font: 400 14px/1.45 'Helvetica Neue', Arial, sans-serif;
+  color: #70747d;
+  margin-top: 8px;
+}
+.opening[data-act=chapter] .book-intro {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #72757e;
+  margin: 0 0 20px;
+}
+.opening[data-act=chapter] .book-project-directory {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  border-top: 1px solid #bbaeb56b;
+  gap: 7px 19px;
+  padding-top: 9px;
+}
+.opening[data-act=chapter] .book-project-entry,
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] {
+  display: grid;
+  grid-template-columns: 20px minmax(0,1fr) 12px;
+  align-items: start;
+  gap: 6px;
+  min-height: 75px;
+  padding: 12px 5px 12px 2px;
+  border: 0;
+  border-bottom: 1px solid #bcaeb438;
+  border-radius: 0;
+  text-align: left;
+  background: transparent;
+  color: #57616b;
+  box-shadow: none;
+  transition: background .18s,color .18s;
+}
+.opening[data-act=chapter] .entry-order {
+  font: 400 11px/21px 'Helvetica Neue', Arial, sans-serif;
+  color: #a28d9a;
+  font-variant-numeric: tabular-nums;
+  padding-left: 3px;
+}
+.opening[data-act=chapter] .entry-text > b {
+  display: block;
+  font: 500 16.5px/1.35 'Helvetica Neue', Arial, 'PingFang SC', sans-serif;
+  letter-spacing: 0;
+  overflow-wrap: normal;
+  color: inherit;
+}
+.opening[data-act=chapter] .entry-text > small {
+  display: block;
+  font: 400 12px/1.4 'Helvetica Neue', Arial, 'PingFang SC', sans-serif;
+  color: #8b8690;
+  margin-top: 7px;
+  letter-spacing: 0;
+}
+.opening[data-act=chapter] .entry-arrow {
+  font: 400 14px/21px Arial, sans-serif;
+  color: #a18e9b;
+  text-align: right;
+}
+.opening[data-act=chapter] .book-project-entry:hover { background: #eee7e83d; color: #304852; }
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] {
+  color: #243e49;
+  background: linear-gradient(110deg,#f8d6cc99,#e8dbe877 55%,#cfe5e777);
+  box-shadow: inset 2px 0 #c77c8e;
+  border-bottom-color: #c9a8b47a;
+}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-text > b { font-weight: 600; }
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-order { color: #a45f79; }
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-text > small { color: #737681; }
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-arrow { color: #9b5571; font-size: 17px; }
+.opening[data-act=chapter] .preview-title {
+  font-family: 'Helvetica Neue', Arial, 'PingFang SC', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+}
+@media(max-width:700px) {
+  .opening[data-act=chapter] .book-project-directory { gap: 10px 12px; }
+  .opening[data-act=chapter] .book-project-entry,
+  .opening[data-act=chapter] .book-project-entry[aria-pressed=true] { min-height: 90px; grid-template-columns: 18px minmax(0,1fr); padding: 11px 5px; gap: 4px; }
+  .opening[data-act=chapter] .entry-text > b { font-size: 15px; }
+  .opening[data-act=chapter] .entry-text > small { font-size: 11px; }
+  .opening[data-act=chapter] .entry-arrow { display: none; }
+}
