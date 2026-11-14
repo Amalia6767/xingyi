@@ -1,0 +1,206 @@
+/* Xingyi's Book · editorial rhythm study, local edition 2026-11-14.
+   Scope: the book reader only. The complete archive retains its published design.
+   Trim: 1168 × 760. Hierarchy: display 36–52 / entry 17 / body 17 / note 13.
+   Colour is ink on paper: one field, one contrasting mark, generous unprinted space. */
+.opening{--spectrum-coral:#f84640;--spectrum-red:#fb292c;--spectrum-peach:#ee866f;--spectrum-cyan:#87b8c4;--spectrum-teal:#365e72;--spectrum-purple:#864c6f;--spectrum-ink:#1a2734;--spectrum:linear-gradient(105deg,#f84640,#ee866f 24%,#864c6f 51%,#87b8c4 77%,#365e72);--chapter-field:#f84640;--chapter-ink:#1a2734;--chapter-accent:#864c6f;--reader-sans:'Helvetica Neue',Arial,'PingFang SC','Hiragino Sans GB',sans-serif;--reader-serif:Didot,'Bodoni 72',Georgia,serif}
+.opening[data-palette=sea]{--chapter-field:#87b8c4;--chapter-accent:#365e72}
+.opening[data-palette=mauve]{--chapter-field:#ee866f;--chapter-accent:#864c6f}
+.opening .page{font-family:var(--reader-sans);color:#1a2734;-webkit-font-smoothing:antialiased}
+.opening .page .running{font:500 12px/1.4 var(--reader-sans);letter-spacing:.08em;border-bottom:1px solid #53616b40;padding-bottom:11px}
+.opening .page:after{opacity:.09}
+.opening .reading-controls{letter-spacing:0}
+.opening .reading-controls #chapter-indicator{color:#68717a}
+.opening .reading-controls #paper-sound{order:5;border:0;padding:7px 8px;font-size:12px;white-space:nowrap;color:#596771}
+.opening .reading-controls #paper-sound[aria-pressed=true]{background:#1a2734;color:#fff}
+.opening .page-bottom{font:400 13px/1.3 var(--reader-sans);color:#606d73}
+.opening .page-bottom button,.opening .page-bottom a{font:inherit}
+.opening .page-bottom a:hover,.opening .page-bottom button:hover{color:var(--chapter-accent);text-decoration:underline;text-underline-offset:4px}
+
+/* A chapter is an opening, not another equally weighted card. */
+.opening[data-act=chapter] .chapter-masthead{position:relative;margin:0 -35px 0;padding:26px 35px 22px;background:var(--chapter-field);min-height:210px;isolation:isolate}
+.opening[data-act=chapter] .chapter-masthead:after{content:'';position:absolute;inset:0;background:url('design/paper-materials/1.png') center/540px;mix-blend-mode:multiply;opacity:.10;z-index:-1;pointer-events:none}
+.opening[data-act=chapter] .left-page>.running{margin:0 -35px;padding:0 35px 13px;background:var(--chapter-field);border:0}
+.opening[data-act=chapter] .left-page{background:linear-gradient(90deg,#fffdf8 85%,#f4eee6 95%,#d1c6bc);padding-top:22px!important}
+.opening[data-act=chapter] .left-page:before{content:'';position:absolute;inset:0 0 auto;height:30px;background:var(--chapter-field);z-index:0}
+.opening[data-act=chapter] .chapter-folio{position:absolute;right:25px;top:13px;font:400 104px/.9 var(--reader-serif);letter-spacing:-8px;color:#fff9;z-index:-1}
+.opening[data-act=chapter] .chapter-question{font:600 35px/1.22 var(--reader-sans)!important;letter-spacing:-.035em;margin:0 0 17px!important;max-width:88%;color:var(--chapter-ink)}
+.opening[data-act=chapter] .chapter-question small{font:400 14px/1.4 var(--reader-sans);letter-spacing:0;display:block;color:#1a2734;margin-top:10px;max-width:90%}
+.opening[data-act=chapter] .book-intro{font:400 14px/1.65 var(--reader-sans);color:#1a2734;max-width:91%;margin:0}
+.opening[data-mode=time][data-act=chapter] .chapter-question{font:500 52px/1 var(--reader-sans)!important;letter-spacing:-.04em;margin-bottom:17px!important}
+.opening[data-mode=time][data-act=chapter] .chapter-question small{display:none}
+.opening[data-mode=time][data-act=chapter] .chapter-masthead{min-height:181px;padding-top:25px}
+.directory-label{display:flex;justify-content:space-between;font:500 11px/1.4 var(--reader-sans);letter-spacing:.04em;color:#6d7278;padding:21px 0 10px}
+.opening[data-act=chapter] .book-project-directory{border:0;padding:0;gap:0 16px;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.opening[data-act=chapter] .book-project-entry,.opening[data-act=chapter] .book-project-entry[aria-pressed=true]{grid-template-columns:22px minmax(0,1fr) 12px;gap:5px;padding:13px 7px 14px 4px;min-height:83px;border-bottom:1px solid #67707926;transition:background .18s,color .18s;align-content:start}
+.opening[data-act=chapter] .entry-text>b{font:500 17px/1.28 var(--reader-sans);letter-spacing:-.015em;color:inherit;text-wrap:pretty}
+.opening[data-act=chapter] .entry-text>small{font:400 12px/1.45 var(--reader-sans);margin-top:7px;color:#757980}
+.opening[data-act=chapter] .entry-order{font:400 12px/1.7 var(--reader-sans);color:#8e7a86;padding:0}
+.opening[data-act=chapter] .entry-arrow{font:400 16px/1.3 var(--reader-sans);color:#897181}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true]{background:#1a2734;color:#fff;box-shadow:inset 3px 0 var(--chapter-field);border-bottom-color:transparent}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-text>b{font-weight:600}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-text>small{color:#e0e9e9}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-order,.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-arrow{color:#ee866f}
+.opening[data-act=chapter] .book-project-entry:not([aria-pressed=true]):hover{background:#fff;color:#1a2734;box-shadow:inset 0 -2px var(--chapter-field)}
+.opening[data-density=dense][data-act=chapter] .book-project-entry{min-height:65px;padding-top:10px;padding-bottom:10px}
+.opening[data-density=dense][data-act=chapter] .entry-text>b{font-size:15.5px;line-height:1.28}
+.opening[data-density=dense][data-act=chapter] .entry-text>small{font-size:12px;margin-top:5px}
+.opening[data-density=dense][data-act=chapter] .chapter-masthead{min-height:190px;padding-top:20px;padding-bottom:16px}
+.opening[data-density=dense][data-act=chapter] .chapter-question{font-size:32px!important;margin-bottom:12px!important}
+.opening[data-density=dense] .directory-label{padding-top:16px}
+
+/* A project spread: headline, plate, caption and colophon. No competing ribbons. */
+.opening[data-act=chapter] .selected-project-running{border-bottom:1px solid #53616b40}
+.opening[data-act=chapter] .selected-project-running>span:first-child{color:#617078;gap:8px}
+.opening[data-act=chapter] .selected-project-running b{background:var(--chapter-field);color:#1a2734;border-radius:0;font:600 12px/1 var(--reader-sans);padding:5px 7px}
+.preview-heading{padding:25px 0 17px}
+.preview-category{font:500 11px/1.4 var(--reader-sans);letter-spacing:.07em;color:#864c6f}
+.opening[data-act=chapter] .preview-title{display:block;min-height:0;font:600 36px/1.05 var(--reader-sans);letter-spacing:-.035em;margin:8px 0 0;text-transform:none;text-wrap:balance;max-width:100%;color:#1a2734}
+.opening[data-act=chapter] .preview-title.long-title{font-size:29px;line-height:1.12}
+.opening[data-act=chapter] .right-page .preview-image{height:231px;overflow:hidden;background:#e6e8e3;box-shadow:0 1px 0 #263e4930}
+.opening[data-act=chapter] .preview-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.03);transition:filter .45s,transform .5s}
+.opening[data-act=chapter] .preview-image:hover img,.opening[data-act=chapter] .preview-image:focus-visible img{filter:grayscale(0);transform:scale(1.018)}
+.opening[data-act=chapter] .preview-image .image-corner{display:flex;align-items:center;justify-content:center;position:absolute;bottom:0;right:0;width:35px;height:35px;background:var(--chapter-field);color:#1a2734;font:400 24px/1 var(--reader-sans);padding:0}
+.opening[data-act=chapter] .preview-meta{font:400 12px/1.45 var(--reader-sans);color:#6c7174;display:flex;justify-content:space-between;gap:15px;margin:9px 0 0;padding:0 0 12px;border-bottom:1px solid #53616b30}
+.opening[data-act=chapter] .preview-summary{font:400 17px/1.7 var(--reader-sans);letter-spacing:0;max-width:96%;margin:18px 0 0;text-wrap:pretty}
+.opening[data-act=chapter] .role{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:0;border:0;margin-top:17px}
+.opening[data-act=chapter] .role small{font:500 11px/1.7 var(--reader-sans);color:#864c6f;padding-top:2px}
+.opening[data-act=chapter] .role p{font:400 13px/1.65 var(--reader-sans);color:#5b6970;margin:0}
+.opening[data-act=chapter] .reading-note{position:absolute;left:35px;right:35px;bottom:62px;margin:0;min-height:61px;padding:12px 16px;display:flex;flex-direction:row-reverse;justify-content:space-between;gap:12px;transform:none;box-shadow:none;background:var(--chapter-field);color:#1a2734;transition:background .2s,color .2s}
+.opening[data-act=chapter] .reading-note>span{font:400 29px/1 var(--reader-sans);transition:transform .2s}
+.opening[data-act=chapter] .reading-note small{font:400 11px/1.4 var(--reader-sans);margin:0 0 4px}
+.opening[data-act=chapter] .reading-note b{font:600 16px/1.3 var(--reader-sans)}
+.opening[data-act=chapter] .reading-note:hover{background:#1a2734;color:#fff;transform:none;box-shadow:none}
+.opening[data-act=chapter] .reading-note:hover>span{transform:translate(3px,-3px)}
+.preview-typeplate{position:relative;height:231px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:24px;background:var(--chapter-field);overflow:hidden;isolation:isolate}
+.typeplate-number{position:absolute;right:13px;top:-20px;font:400 230px/1 var(--reader-serif);letter-spacing:-16px;color:#fff9;z-index:-1}
+.typeplate-kind{font:500 12px/1.5 var(--reader-sans);letter-spacing:.08em;margin-bottom:9px}
+.preview-typeplate>strong{font:500 25px/1.2 var(--reader-sans);max-width:75%;text-wrap:balance}
+.typeplate-arrow{position:absolute;right:19px;bottom:17px;font-size:30px}
+.preview-typeplate:hover .typeplate-arrow{transform:translate(3px,-3px)}
+
+/* A pause at the front: colour carries the voice, the opposite page carries the facts. */
+.opening[data-act=intro] .left-page{background:linear-gradient(90deg,#1a2734 85%,#1a2734);color:#fffdf7}
+.opening[data-act=intro] .left-page>.running,.opening[data-act=intro] .left-page .page-bottom{color:#d2e3e4;border-color:#c4d6d54d}
+.opening[data-act=intro] .quiet-prose{margin:55px 0 0;max-width:100%}
+.prose-mark{display:block;color:#f84640;font:400 100px/.8 var(--reader-serif);margin:0 0 48px}
+.opening[data-act=intro] .quiet-prose>p:first-of-type{font:400 26px/1.65 var(--reader-sans);letter-spacing:-.025em;color:#fffdf7}
+.quiet-prose strong{display:block;font-size:33px;font-weight:500;margin-bottom:17px}
+.quiet-prose>p:first-of-type>span{display:block;font-size:25px;line-height:1.8}
+.opening[data-act=intro] .quiet-prose p[lang=en]{font:400 17px/1.7 var(--reader-sans);margin-top:58px;color:#c4dbdc;max-width:370px}
+.opening[data-act=intro] .author-frontispiece{min-height:0;height:630px;padding-top:30px;display:flex;flex-direction:column}
+.opening[data-act=intro] .author-kicker{font:500 11px/1.4 var(--reader-sans);letter-spacing:.12em;color:#864c6f;margin-bottom:11px}
+.opening[data-act=intro] .author-frontispiece h2{font:400 54px/1 var(--reader-serif);margin:0 0 27px;letter-spacing:-1.5px}
+.opening[data-act=intro] .author-bio>p{font:400 17px/1.8 var(--reader-sans);margin:0 0 13px;max-width:97%}
+.opening[data-act=intro] .author-bio>div[lang=en]{margin-top:22px;max-width:94%}
+.opening[data-act=intro] .author-bio>div[lang=en] p{font:400 14px/1.65 var(--reader-sans);color:#647078;margin-bottom:11px}
+.opening[data-act=intro] .author-connect{margin-top:auto;padding:16px 0 0;border-top:1px solid #66727a40}
+.opening[data-act=intro] .author-connect>div{font-size:12px;gap:9px 15px;margin-top:12px}
+.opening[data-act=intro] .author-connect button{font-size:12px}
+
+/* Index: paper on the left; a full ink field on the right. */
+.opening[data-act=index] .contents-title{font:500 37px/1.2 var(--reader-sans)!important;letter-spacing:-.04em;margin:35px 0 28px!important}
+.opening[data-act=index] .contents-title small{font:400 16px/1.5 var(--reader-sans);display:block;margin-top:10px;color:#6a727a;letter-spacing:0}
+.opening[data-act=index] .reading-modes{display:flex;gap:22px;border:0;margin-bottom:18px}
+.opening[data-act=index] .reading-modes button{padding:8px 0;border:0;border-bottom:2px solid transparent;font:400 14px/1.4 var(--reader-sans);color:#73727a;background:transparent}
+.opening[data-act=index] .reading-modes button[aria-pressed=true]{color:#1a2734;border-color:#1a2734;font-weight:600}
+.opening[data-act=index] .question-index button{padding:22px 10px;gap:14px;border-bottom:1px solid #53616b30}
+.opening[data-act=index] .question-index h3{font:500 21px/1.35 var(--reader-sans);letter-spacing:-.015em}
+.opening[data-act=index] .question-index h3 small{font:400 13px/1.5 var(--reader-sans);display:block;margin-top:7px;color:#6c737a}
+.opening[data-act=index] .question-index p{font:400 12px/1.4 var(--reader-sans);margin-top:12px}
+.opening[data-act=index] .question-index button[aria-pressed=true]{background:#1a2734;color:#fff;box-shadow:inset 3px 0 var(--chapter-field)}
+.opening[data-act=index] .question-index button[aria-pressed=true] h3 small,.opening[data-act=index] .question-index button[aria-pressed=true] p{color:#d1e1e1}
+.opening[data-act=index] .question-index button[aria-pressed=true]>span{color:#ee866f}
+.opening[data-act=index] .right-page{background:linear-gradient(90deg,#1a273430,transparent 12%),var(--chapter-field);color:#1a2734}
+.opening[data-act=index] .chapter-invitation{margin:34px 4px 0;position:relative}
+.opening[data-act=index] .invitation-number{font:400 132px/.85 var(--reader-serif);color:#fffaf0;letter-spacing:-10px;margin:0 0 35px}
+.opening[data-act=index] .chapter-invitation h2{font:500 36px/1.24 var(--reader-sans);letter-spacing:-.03em;margin:0 0 23px;max-width:92%}
+.opening[data-act=index] .chapter-invitation h2 small{display:block;font:400 16px/1.45 var(--reader-sans);letter-spacing:0;margin-top:13px;color:#1a2734}
+.opening[data-act=index] .chapter-invitation>p:not(.invitation-number){font:400 16px/1.65 var(--reader-sans);max-width:88%}
+.opening[data-act=index] .chapter-invitation .chapter-english{font:400 13px/1.6 var(--reader-sans)!important;margin-top:10px;color:#365e72}
+.opening[data-act=index] .chapter-samples{display:flex;flex-wrap:wrap;gap:6px 15px;font:400 12px/1.5 var(--reader-sans);margin:24px 0 25px;padding-top:16px;border-top:1px solid #334e5740;color:#1a2734}
+.opening[data-act=index] .chapter-invitation button{background:#1a2734;color:#fff;border:0;font:500 15px/1.4 var(--reader-sans);padding:12px 18px}
+.opening[data-act=index] .chapter-invitation button:hover{background:#365e72}
+
+/* Tabs have their own fixed type box, independent of active styling. */
+.opening .chapter-tabs{width:46px;top:30px;gap:14px;right:0}
+.opening .chapter-tabs button,.opening .chapter-tabs button[aria-current=page]{width:46px;height:128px;padding:12px 5px 15px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;overflow:visible;border-radius:0 6px 6px 0;transform:none!important;transition:background .2s,box-shadow .2s}
+.opening .chapter-tabs button b,.opening .chapter-tabs button[aria-current=page] b{display:flex;align-items:center;justify-content:center;flex:0 0 24px;width:26px;height:24px;padding:0;margin:0;font:600 13px/1 var(--reader-sans);border-radius:0;background:transparent;color:inherit}
+.opening .chapter-tabs button>span,.opening .chapter-tabs button[aria-current=page]>span{writing-mode:horizontal-tb;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;margin:0;font:500 13px/1.3 var(--reader-sans);letter-spacing:0;white-space:nowrap}
+.opening .chapter-tabs button>span i{font:inherit;font-style:normal}
+.opening .chapter-tabs button>span i+i{padding-top:5px;border-top:1px solid currentColor}
+.opening .chapter-tabs button[aria-current=page]{background:var(--chapter-field)!important;color:#1a2734!important;border-color:#9b7e8e;box-shadow:3px 5px 6px #45323f33}
+.opening .chapter-tabs button[aria-current=page] b{background:#1a2734;color:white}
+.opening .chapter-tabs button[aria-current=page]:before{top:12px;bottom:15px;width:3px;background:#fff9}
+.opening[data-mode=time] .chapter-tabs{gap:9px}
+.opening[data-mode=time] .chapter-tabs button{height:91px;padding-top:12px;padding-bottom:15px;gap:12px}
+.opening[data-mode=time] .chapter-tabs button>span{font-size:12px}
+
+/* Paper movement is brief; selecting a work moves only the preview. */
+@keyframes editorial-arrive{from{opacity:.55;transform:perspective(1600px) rotateY(-3deg) translateX(5px)}to{opacity:1;transform:none}}
+@keyframes editorial-preview{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:none}}
+.opening .turning .right-page{animation:editorial-arrive .42s cubic-bezier(.2,.7,.2,1) both;transform-origin:left center}
+.opening .turning.preview-change .right-page{animation:editorial-preview .24s ease-out both}
+.opening .project-print{transition:transform .25s,box-shadow .25s}
+.opening .project-print:hover{z-index:8;box-shadow:3px 10px 14px #253e4930;transform:rotate(0deg) translateY(-3px)}
+@media(min-width:701px){.opening .reading-controls{max-width:1320px;gap:8px}.opening .reading-controls button{font-size:12px}}
+@media(max-width:700px){
+ .opening .book,.opening[data-act=intro] .book,.opening[data-act=index] .book,.opening[data-act=chapter] .book{height:auto;min-height:0;max-height:none}
+ .opening .book>.page,.opening[data-act=intro] .book>.page,.opening[data-act=index] .book>.page,.opening[data-act=chapter] .book>.page{height:auto;min-height:650px;max-height:none;padding:24px 23px 70px;overflow:hidden}
+ .opening[data-act=chapter] .chapter-masthead{margin-inline:-23px;padding:24px 23px;min-height:200px}
+ .opening[data-act=chapter] .left-page>.running{margin-inline:-23px;padding-inline:23px;font-size:10px}
+ .opening[data-act=chapter] .chapter-question{font-size:30px!important}
+ .opening[data-act=chapter] .chapter-folio{font-size:90px;right:16px}
+ .opening[data-act=chapter] .book-intro{font-size:13px;max-width:100%}
+ .opening[data-act=chapter] .book-project-directory{gap:0 12px}
+ .opening[data-act=chapter] .book-project-entry,.opening[data-act=chapter] .book-project-entry[aria-pressed=true]{grid-template-columns:17px 1fr;min-height:82px;padding:13px 5px;gap:4px}
+ .opening[data-act=chapter] .entry-text>b,.opening[data-density=dense][data-act=chapter] .entry-text>b{font-size:15px}
+ .opening[data-act=chapter] .entry-text>small{font-size:11px}
+ .opening .directory-label{font-size:10px}
+ .opening[data-act=chapter] .preview-title{font-size:32px}
+ .opening[data-act=chapter] .right-page .preview-image,.preview-typeplate{height:200px}
+ .opening[data-act=chapter] .preview-meta{font-size:11px}
+ .opening[data-act=chapter] .preview-summary{font-size:16px}
+ .opening[data-act=chapter] .role{grid-template-columns:1fr;gap:5px}
+ .opening[data-act=chapter] .reading-note{position:relative;left:auto;right:auto;bottom:auto;margin:24px 0 12px}
+ .opening .chapter-tabs{width:37px;right:-9px;gap:12px}
+ .opening .chapter-tabs button,.opening .chapter-tabs button[aria-current=page]{width:37px;height:122px;padding:12px 4px 14px;gap:12px}
+ .opening .chapter-tabs button>span,.opening .chapter-tabs button[aria-current=page]>span{font-size:12px}
+ .opening[data-mode=time] .chapter-tabs button{height:82px}
+ .opening .reading-controls #paper-sound{font-size:11px}
+ .opening[data-act=intro] .quiet-prose{margin:40px 0 45px}
+ .opening[data-act=intro] .quiet-prose strong{font-size:26px}
+ .opening[data-act=intro] .quiet-prose>p:first-of-type>span{font-size:20px}
+ .opening[data-act=intro] .quiet-prose p[lang=en]{font-size:15px;margin-top:34px}
+ .opening[data-act=intro] .author-frontispiece{height:auto;padding-top:27px}
+ .opening[data-act=intro] .author-frontispiece h2{font-size:46px}
+ .opening[data-act=intro] .author-connect{margin-top:25px}
+ .opening[data-act=index] .contents-title{font-size:31px!important}
+ .opening[data-act=index] .question-index h3{font-size:18px}
+ .opening[data-act=index] .chapter-invitation{margin-top:28px}
+ .opening[data-act=index] .chapter-invitation h2{font-size:31px}
+ .opening[data-act=index] .chapter-invitation button{margin-bottom:20px}
+ .opening .page-bottom,.opening .right-page .page-bottom{left:23px;right:23px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .opening *, .opening *:before,.opening *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .opening .preview-image:hover img{transform:none}
+}
+
+/* Pigments sampled from the approved reference image; no replacement palette.
+   Gradients occupy the display areas, while text stays over solid ink/paper. */
+.opening[data-act=index] .right-page{
+ background-image:linear-gradient(90deg,#1a273430,transparent 12%),radial-gradient(ellipse at 24% 30%,#fb292c,transparent 58%),radial-gradient(ellipse at 92% 5%,#365e72,transparent 60%),linear-gradient(115deg,#ee866f,#864c6f 55%,#87b8c4);
+ background-size:100% 100%,100% 195px,100% 195px,100% 195px;
+ background-repeat:no-repeat;background-color:var(--chapter-field);
+}
+.opening[data-act=index] .right-page>.running{color:white;border-color:#ffffff50}
+.opening[data-act=index] .invitation-number{color:#fffdf7}
+.opening[data-act=chapter] .chapter-folio{color:#ffffffc9}
+.opening[data-act=chapter] .chapter-masthead:before{content:'';position:absolute;top:0;right:0;width:7px;height:100%;background:var(--spectrum);z-index:1}
+.opening[data-act=chapter] .preview-typeplate{background:linear-gradient(90deg,var(--chapter-field) 15%,transparent 85%),radial-gradient(ellipse at 92% 10%,#365e72,transparent 64%),linear-gradient(120deg,#ee866f,#864c6f 60%,#87b8c4)}
+.opening[data-act=chapter] .preview-typeplate>strong,.opening[data-act=chapter] .typeplate-kind{background:var(--chapter-field);padding:3px 7px;margin-left:-7px}
+.opening[data-act=chapter] .typeplate-arrow{color:white}
+.opening[data-act=chapter] .reading-note{border-right:7px solid #365e72}
+.opening[data-act=chapter] .reading-note:hover{border-right-color:#f84640}
+.opening[data-act=intro] .quiet-prose:after{content:'';display:block;width:92px;height:5px;margin-top:32px;background:var(--spectrum)}
+.opening .project-cover-shell .book-heading h1 em,.opening .author-frontispiece h2 em,.nav .name-spectrum{background:linear-gradient(105deg,#f84640,#864c6f 52%,#365e72);background-clip:text;-webkit-background-clip:text;color:transparent}

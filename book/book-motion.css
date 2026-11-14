@@ -1,0 +1,46 @@
+/* Shared trim and stable vertical framing. Cover open/close translates the whole book horizontally. */
+.opening .turning .right-page,.opening .turning.preview-change .right-page,.opening .opening-book,.opening .opening-book .page{animation:none!important}
+.opening .book.preview-change .right-page{animation:paper-preview-settle .20s ease-out!important}
+@keyframes paper-preview-settle{from{opacity:.55}to{opacity:1}}
+#book.gl3d>.page{visibility:visible!important}
+#book.paper-in-motion>.page{visibility:hidden!important}
+#book.paper-in-motion{isolation:isolate}
+#book #glturn{pointer-events:none!important;z-index:30!important}
+.paper-motion-hold,.paper-motion-bed{position:absolute;inset:0;display:flex;width:1168px;height:760px;overflow:hidden;z-index:40;pointer-events:none;contain:layout paint}
+.paper-motion-bed{z-index:20}
+.paper-motion-hold *,.paper-motion-bed *{pointer-events:none!important;animation:none!important;transition:none!important}
+.opening:not([data-act]) .book-stage{visibility:hidden}
+.closed-book-scene:not(.cover-ready) .scrapbook{opacity:0;pointer-events:none}
+.closed-book-scene.cover-ready .scrapbook{opacity:1}
+/* The cover is the book's right leaf: exactly the same trim and spine. */
+@media(min-width:701px){
+ #book{--book-x:21px;transform:translate3d(var(--book-x),0,0)!important;transition:none!important}
+ .opening[data-act=cover] #book{--book-x:-271px}
+ .opening .closed-book-scene{position:absolute!important;left:584px;top:0;width:584px!important;height:760px!important;min-height:760px;margin:0!important;padding:0!important;z-index:8}
+ .opening .closed-book-scene .project-cover-shell,.opening .closed-book-scene .scene{width:584px;height:760px;display:block;padding:0!important}
+ .opening .project-cover-shell .scrapbook.portrait-cover{width:584px!important;height:760px!important;min-height:760px!important;max-height:760px!important}
+ .opening .portrait-cover .portrait-masthead{height:232px}
+ .opening .portrait-cover .portrait-colophon{top:236px}
+ .opening[data-act=cover] .book{background:transparent;box-shadow:none}
+ .opening[data-act=cover] .book:before,.opening[data-act=cover] .book:after{display:none}
+ .opening[data-act=cover] .book>.page{visibility:hidden}
+ .opening[data-act=cover] .reading-controls{visibility:hidden!important;pointer-events:none}
+ .opening[data-act=cover] .book-stage:before,.opening[data-act=cover] .book-stage:after,.opening.cover-transition-active .book-stage:before,.opening.cover-transition-active .book-stage:after{display:none!important}
+}
+#book.cover-transition-active>.page,#book.cover-transition-active>.closed-book-scene{visibility:hidden!important;pointer-events:none!important}
+#book.cover-transition-active{background:transparent!important;box-shadow:none!important}
+#book.cover-transition-active:before,#book.cover-transition-active:after{display:none}
+.cover-motion-shell{position:absolute;inset:0;width:1168px;height:760px;z-index:25;pointer-events:none;perspective:6000px;perspective-origin:584px 380px;isolation:isolate}
+.cover-motion-right{z-index:0;position:absolute;left:584px;top:0;width:584px;height:760px}
+.cover-motion-bound{z-index:2;position:absolute;left:584px;top:0;width:584px;height:760px;transform-origin:left center;transform-style:preserve-3d;will-change:transform;pointer-events:none}
+.cover-motion-front,.cover-motion-back{position:absolute;inset:0;width:584px;height:760px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fffefa}
+.cover-motion-front{transform:translateZ(.25px)}
+.cover-motion-back{transform:rotateY(180deg) translateZ(.25px)}
+.cover-motion-bound:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,59,75,var(--hinge-shade,0)),transparent 12%);pointer-events:none;transform:translateZ(.6px)}
+.cover-motion-front .portrait-cover{margin:0!important;min-height:760px!important;max-height:760px!important;width:584px!important;height:760px!important;position:absolute!important;left:0!important;top:0!important;box-shadow:none!important}
+@media(max-width:700px){.opening[data-act=cover] .book>.page{display:none!important}.opening[data-act=cover] .book{height:auto!important;min-height:0!important;max-height:none!important}.opening .closed-book-scene{position:relative!important;width:100%!important;height:auto!important}.opening .closed-book-scene .portrait-cover{aspect-ratio:584/760}}
+#book.paper-corner-ready:after{inset:auto 0 0 auto;width:27px;height:29px;box-shadow:-4px -4px 9px #283b4b20;transform:rotate(-3deg) translate(-2px,-2px);background:linear-gradient(135deg,transparent 45%,#d6d1d8 48%,#fffefa 67%);transition:transform .16s,box-shadow .16s;z-index:6;border-radius:0 0 6px 0}
+#book.paper-motion-fallback>.page{animation:paper-preview-settle .20s ease-out}
+@media(prefers-reduced-motion:reduce){.cover-motion-shell,.paper-motion-hold,#glturn{display:none!important}.opening .book.preview-change .right-page{animation:none!important}}
+
+@media(min-width:701px){.opening,.opening[data-act=cover]{gap:5px!important}}

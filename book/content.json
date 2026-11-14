@@ -160,16 +160,57 @@
       "kind": "software",
       "year": 2026,
       "status": "已开源",
-      "summary": "将专业工作拆成九个可组合技能包，连接输入、判断、生成与核查。",
+      "summary": "把真实展陈投标与前策经验拆成九个可组合的 AI 技能，连接标书分析、主题推导、方案设计、图文交付与内容核查。",
       "role": "专业工作流设计 · Skills 开发与质量控制",
       "body": [
         {
-          "title": "方法",
-          "text": "覆盖需求分析、主题推导、方案生产、PPT 结构与交付。为不同任务约定输入、步骤与可检查的输出。"
+          "title": "从真实工作中整理出来的系统",
+          "titleEn": "A working system for curation",
+          "text": "Curator Skills 是以 Claude Code Skills 形式组织的展厅、展馆投标工作套件。它来自策展人在真实投标项目中的工作经验：九个技能对应九个工序，可以独立使用，也能衔接成一条从资料到交付的工作流。",
+          "items": [
+            "拿到标书：提取关键信息、识别废标风险，生成答疑疑问清单。",
+            "构思方案：推导主题、组织叙事，让专业判断进入方案形成的过程。",
+            "输出交付物：生成方案母版、画册页面说明、PPT 排版指南与交互组任务书。",
+            "质量核查：对 AI 生成内容做来源标注与独立交叉验证，帮助发现需要回查的问题。"
+          ]
         },
         {
-          "title": "质量与复用",
-          "text": "使用来源标注、双轮核查和明确的中间状态，让专业判断与生成执行相互配合。"
+          "title": "九个技能，对应九道工序",
+          "titleEn": "Nine skills, one connected workflow",
+          "text": "围绕展陈投标中的实际分工，约定每项任务的输入、步骤与可检查的输出。",
+          "items": [
+            "投标分析：分析招标文件，提取要求与评分标准，按类别和职能梳理答疑问题。",
+            "投标画册撰写：为画册组织页面说明，兼顾汇报讲解与甲方阅读。",
+            "方案设计：基于标书分析与答疑增量，形成 Word、PPT 或网页形式的方案母版。",
+            "方案解读：提炼一句话核心、三大核心和五分钟内部讲解脚本。",
+            "展陈主题推导：从宏观理念逐层推到空间命名与具体设计元素。",
+            "展陈大纲：用三页 PPT 组织主题、诠释与大纲要点。",
+            "PPT 排版：逐页给出标题层级、内容组织和视觉建议。",
+            "交互组交付：将方案转为可执行的设计任务，并对齐招标技术评分。",
+            "内容验证：进行溯源标注与独立交叉核查，输出带评级的验证报告。"
+          ]
+        },
+        {
+          "title": "让判断有依据，让方案可检查",
+          "titleEn": "Reasoning before production",
+          "text": "核心不只是生成更多文字，而是把策展经验中的判断方法显式化，让后续协作可以回看依据、检查推导。",
+          "items": [
+            "策展五力：价值闭环力、精准角色力、分层叙事力、场域应变力与进化工具力，作为方案构思的五项检查维度。",
+            "九层递进法：从哲学层面的宏观理念逐层推到视觉设计元素，保留主题形成的过程。",
+            "评分点与证据映射：逐项说明方案写什么、附什么证明，以及如何可视化。",
+            "口径优先级：书面澄清、公告、口头纪要与初版标书分清先后，减少多轮答疑中的口径混乱。",
+            "双盲交叉验证：用两个独立轮次核查生成内容，两轮共同发现的问题才作为高置信度问题处理。"
+          ]
+        },
+        {
+          "title": "一条可以接着往下做的工作流",
+          "titleEn": "From a brief to a handover",
+          "text": "例如，先分析一份展厅招标文件，获得分析报告与分类疑问清单；再结合答疑结果推导主题、形成方案与评分点证据映射；之后拆为画册、演示文稿和交互组的执行说明。任一阶段的生成内容，都可以再进入独立核查。"
+        },
+        {
+          "title": "适合谁，如何协作",
+          "titleEn": "Who it is for",
+          "text": "面向策展人、展陈设计公司和投标团队，也适用于需要把大量甲方资料整理为可讨论、可执行方案的工作。技能之间既能串联，也支持按单个任务取用。仓库案例已做匿名化处理，保留方法论与推导过程；开源部分以 MIT 许可证发布。"
         }
       ],
       "links": [
@@ -187,14 +228,19 @@
       ],
       "gallery": [],
       "flow": [
-        "任务输入",
-        "专业判断",
-        "核查交付"
+        "理解标书与需求",
+        "推导主题与方案",
+        "交付、核查与复用"
       ],
       "primary": {
         "label": "查看 GitHub",
         "url": "https://github.com/Amalia6767/curator-skills",
         "type": "github"
+      },
+      "readmeSource": {
+        "label": "阅读完整项目 README",
+        "url": "https://github.com/Amalia6767/curator-skills/blob/main/README.md",
+        "revision": "32153a3e18a182a469ab9eed6a451922cc0d5e95"
       }
     },
     {
@@ -281,7 +327,6 @@
         "可穿戴"
       ],
       "gallery": [
-        "assets/lumi.jpg",
         "assets/lumi-build.jpg",
         "assets/lumi-ble.jpg",
         "assets/lumi-ui.jpg"
@@ -296,7 +341,8 @@
         "url": "#/project/lumipal",
         "type": "case",
         "label": "阅读项目介绍"
-      }
+      },
+      "videoPoster": "assets/lumipal-product-board.jpg"
     },
     {
       "id": "wodue",
@@ -304,29 +350,80 @@
       "kind": "software",
       "year": 2026,
       "status": "已公开发布",
-      "summary": "从自己的日程需求出发，构建日历、提醒、专注与长期项目的原生 macOS 应用。",
+      "summary": "给每一天，留一点余地。为作业、邮件通知、演示与个人活动交织的生活而做的 macOS 日程工具，把未来节点落实为今天的时间安排。",
       "role": "独立产品定义 · 交互设计 · AI 辅助开发与发布",
       "body": [
         {
-          "title": "构建",
-          "text": "使用 SwiftUI / AppKit 连接日历、提醒、桌面便签、专注和长期项目；自主推进编码、调试、品牌与交互迭代。"
+          "title": "给每一天，留一点余地",
+          "titleEn": "A quiet desktop planner",
+          "text": "我Due！为课程作业、邮件通知、Presentation 和个人活动交织的生活而做：把未来节点落实为今天的时间安排，再用专注与休息一段段推进。平时，桌面便签几乎没有底色；鼠标移入，底板和操作浮现。临近截止时，提醒逐级变明显。"
         },
         {
-          "title": "交付",
-          "text": "已公开源代码和安装包，支持继续依据真实使用需求迭代。"
+          "title": "今日节奏：先看清今天",
+          "titleEn": "The daily workbench",
+          "text": "v0.5.0 将当前事项、专注与休息、近期节点、项目进展放在同一个工作台，减少在清单、日历和计时器之间来回切换。",
+          "items": [
+            "当前事项：从眼下的一段安排开始推进，连接专注控制与休息。",
+            "u 杯：呈现当日计划完成进度；长期项目另行累计实际专注投入。",
+            "一天的动线：重叠事件仍保留独立色阶与轮廓，悬停可看时间、时长、状态和完整标题。",
+            "清单中的痕迹：未完成事项在前，已完成内容保留划线，能看见已经做过的事。"
+          ],
+          "figure": "assets/wodue-workbench-v050.svg",
+          "caption": "v0.5.0 今日工作台界面示意。日程为虚构数据，并非实际使用截图。"
         },
         {
-          "title": "视觉与交互迭代",
-          "text": "以“今日节奏”组织当下任务、时间分配与下一节点，围绕实际使用继续调整信息层级与交互。图示为改版设计提案。"
+          "title": "长期项目，拆成日常投入",
+          "titleEn": "From a distant goal to a daily practice",
+          "text": "为项目设置目标、日期和每日投入，可按工作日安排，也支持特定日期的例外；多个里程碑与项目成果分别记录。项目关联的专注会累计实际工作时间，暂停、休息与离线时间不计入新的专注记录。",
+          "items": [
+            "持续提醒：从项目开始或选定的提前日期起，设置倒计时与每日提醒。",
+            "专注节奏：支持 25/5、50/10 或自定义轮次，暂停、继续与菜单栏计时。",
+            "区分过程与成果：完成一段准备时间，不等于作业已经提交；投入达到估算值，也不会自动把项目标成完成。"
+          ]
+        },
+        {
+          "title": "安静陪伴，需要时再提醒",
+          "titleEn": "Reminders with a sense of timing",
+          "text": "截止雷达关注未来 72 小时，并在截止当天、最后两小时、最后三十分钟及逾期后逐步加强提醒。只有日期的事项仍保留为日期，不擅自添加具体时刻。",
+          "items": [
+            "桌面卡片可确认、延后 30 分钟或完成；延后不会把精确截止时间隐藏到截止之后。",
+            "会议与活动在开始前 15 分钟和开始时提醒，卡片可直接打开保存的会议链接。",
+            "便签支持置顶、就地添加事项与紧凑项目进度，未完成内容优先显示。"
+          ]
+        },
+        {
+          "title": "日历与通知，先预览再收进来",
+          "titleEn": "Bring plans together, deliberately",
+          "text": "可选择只读映射 Mac 日历，在应用里完成事项不会修改原始日历事件。导入项可以在本地修正，已修改的字段会在后续同步中受到保护。邮件、活动文字及 Canvas 作业通知通过主动粘贴、本地解析、预览和确认保存进入计划；应用不会读取邮箱、监控剪贴板或登录 Canvas。"
+        },
+        {
+          "title": "一个会说话的 u",
+          "titleEn": "Identity and interaction",
+          "text": "u 既是字母，也是正在发音的嘴；上方的珊瑚水滴延续了感叹号的形态。紫墨、珊瑚与暖底共同构成品牌色彩，让日程界面保持安静，也让需要注意的时刻有明确的视觉信号。",
+          "figure": "assets/wodue-brand-v050.svg",
+          "caption": "我Due！品牌标志、应用字标与紫墨／珊瑚／暖底配色。"
+        },
+        {
+          "title": "当前版本与使用边界",
+          "titleEn": "The current release",
+          "text": "已公开 v0.5.0 预览版，适用于 Apple Silicon Mac、macOS 14 及以上；公开预览版尚未 Apple 公证。数据保存在本地，没有应用自有的云服务。计划由使用者决定，目前不提供全天自动重排、手机端、应用自有跨设备同步或团队协作。"
         }
       ],
       "links": [
         {
-          "label": "源码与安装",
+          "label": "源码与完整说明",
           "url": "https://github.com/Amalia6767/wodue"
+        },
+        {
+          "label": "v0.5.0 下载与版本说明",
+          "url": "https://github.com/Amalia6767/wodue/releases/tag/v0.5.0"
+        },
+        {
+          "label": "中文使用说明",
+          "url": "https://github.com/Amalia6767/wodue/blob/main/docs/使用说明.md"
         }
       ],
-      "image": "assets/wodue-design.png",
+      "image": "assets/wodue-workbench-v050.svg",
       "tags": [
         "SwiftUI",
         "macOS",
@@ -334,7 +431,7 @@
         "原生应用"
       ],
       "gallery": [
-        "assets/wodue-design.png"
+        "assets/wodue-ribbon-v050.svg"
       ],
       "flow": [
         "日程与提醒",
@@ -345,6 +442,15 @@
         "label": "查看 GitHub",
         "url": "https://github.com/Amalia6767/wodue",
         "type": "github"
+      },
+      "figureCaptions": {
+        "assets/wodue-workbench-v050.svg": "v0.5.0 今日工作台界面示意；全部日程为虚构数据，并非实际截图。",
+        "assets/wodue-ribbon-v050.svg": "重叠事件动线与悬停信息卡示意。"
+      },
+      "readmeSource": {
+        "label": "阅读完整项目 README",
+        "url": "https://github.com/Amalia6767/wodue/blob/main/README.md",
+        "revision": "75832398ebdfac162d143cb04dc7526dcf174742"
       }
     },
     {
@@ -363,6 +469,10 @@
         {
           "title": "迭代",
           "text": "依据试玩反馈修改提示、引导与流程，将创意表达转为用户可以操作的体验。"
+        },
+        {
+          "title": "从行旅，到自己的一卷",
+          "text": "玩家从此岸走向山顶，在途中选择景致；桥、船与来路既是场景，也是取景中的线索。登高回望，沿途选择的三景汇成小卷，留下这一次行旅的观看与取舍。"
         }
       ],
       "links": [
@@ -375,7 +485,7 @@
           "url": "https://github.com/Amalia6767/rujuan-qianli"
         }
       ],
-      "image": "assets/rujuan.jpg",
+      "image": "assets/rujuan-river-view.jpg",
       "tags": [
         "Three.js",
         "游戏",
@@ -383,7 +493,9 @@
         "AI 资产"
       ],
       "gallery": [
-        "assets/rujuan-landscape.jpg"
+        "assets/rujuan-summit-view.jpg",
+        "assets/rujuan-ending.jpg",
+        "assets/rujuan-scroll-summary.jpg"
       ],
       "flow": [
         "山水叙事",
@@ -394,6 +506,12 @@
         "label": "打开项目网站",
         "url": "https://amalia6767.github.io/rujuan-qianli/",
         "type": "website"
+      },
+      "figureCaptions": {
+        "assets/rujuan-river-view.jpg": "此岸取景：沿长桥、村舍与舟行展开的青绿山水场景。",
+        "assets/rujuan-summit-view.jpg": "山顶高远：回望桥、船与来路，将旅程转为自己的取景。",
+        "assets/rujuan-ending.jpg": "作品尾声与创作署名：从山水中的行旅回到这卷流传至今的画。",
+        "assets/rujuan-scroll-summary.jpg": "收卷界面：沿途选取的三景汇成一幅小卷，可收藏、重走或回到画中。"
       }
     },
     {

@@ -1,0 +1,70 @@
+/* Sampled from Xingyi's supplied grain gradient, 2026-11-14.
+   Berry #a95262 / purple #834f70 / slate #565881 / blue #4a7690 /
+   mist #708e9a. Pale colours are those pigments mixed with paper white.
+   Colour-only local trial. Keep the reader's dimensions and type intact. */
+:root{
+ --ink:#283b4b;--paper-ink:#283b4b;--coral:#a95262;--line:#d4d2d8;
+ --berry:#a95262;--violet:#834f70;--slate:#565881;--sea:#4a7690;--mist:#708e9a;
+ --spectrum:linear-gradient(110deg,#a95262 0%,#834f70 22%,#565881 48%,#4a7690 77%,#708e9a);
+}
+body{background:#fafafa}
+.opening{--spectrum-coral:#a95262;--spectrum-red:#cd545a;--spectrum-peach:#a95262;--spectrum-cyan:#708e9a;--spectrum-teal:#4a7690;--spectrum-purple:#834f70;--spectrum-ink:#283b4b;--spectrum:linear-gradient(110deg,#a95262,#834f70 22%,#565881 48%,#4a7690 77%,#708e9a);--chapter-field:#d8d1dc;--chapter-ink:#283b4b;--chapter-accent:#834f70;--chapter-gradient:linear-gradient(112deg,#834f70 0%,#565881 46%,#4a7690 82%,#708e9a);background:radial-gradient(ellipse at 7% 12%,#834f700a,transparent 58%),radial-gradient(ellipse at 92% 80%,#4a76900d,transparent 60%),#f3f2f2}
+.opening[data-palette=sea]{--chapter-field:#d4dfe4;--chapter-accent:#4a7690;--chapter-gradient:linear-gradient(112deg,#565881,#4a7690 64%,#708e9a)}
+.opening[data-palette=mauve]{--chapter-field:#ded3db;--chapter-accent:#834f70;--chapter-gradient:linear-gradient(112deg,#a95262 -35%,#834f70 28%,#565881 75%,#4a7690)}
+.nav{background:#fffffff2;border-color:#dedde0}
+.nav>button span{background:#d4dfe4}
+.nav .name-spectrum,.opening .project-cover-shell .book-heading h1 em,.opening .author-frontispiece h2 em{background:var(--spectrum);background-clip:text;-webkit-background-clip:text;color:transparent}
+button:hover,a:hover{color:#834f70}
+:focus-visible{outline-color:#4a7690}
+/* Cover: the warm pigment is one small dot, surrounded by blue and purple. */
+.opening .project-cover-shell .dot{background:#cd545a;box-shadow:none}
+.opening .project-cover-shell .dot.d2{background:#834f70}
+.opening .project-cover-shell .dot.d3{background:#708e9a}
+.opening .project-cover-shell .date-note,.opening .project-cover-shell .cover-footer button,.opening .project-cover-shell .h2,.opening .project-cover-shell .h3{color:#834f70}
+.opening .project-cover-shell .handwritten,.opening .project-cover-shell .h1,.opening .project-cover-shell .h4{color:#4a7690}
+.opening .project-cover-shell .scribbles{stroke:#708e9a}
+.opening .project-cover-shell .author-cover-label{color:#834f70}
+/* A single printed field, with the supplied grain, carries each chapter. */
+.opening[data-act=chapter] .chapter-masthead{background:var(--chapter-gradient);color:#fff}
+.opening[data-act=chapter] .chapter-masthead:after{background:url('design/palette/grain-spectrum.png') right center/150% 100%;mix-blend-mode:soft-light;opacity:.28}
+.opening[data-act=chapter] .chapter-masthead:before{background:#708e9a}
+.opening[data-act=chapter] .left-page>.running,.opening[data-act=chapter] .left-page:before{background:#fffefa;color:#64717d}
+.opening[data-act=chapter] .chapter-question,.opening[data-act=chapter] .chapter-question small,.opening[data-act=chapter] .book-intro{color:#fff}
+.opening[data-act=chapter] .chapter-question small{opacity:.83}
+.opening[data-act=chapter] .chapter-folio{color:#ffffff42}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true]{background:var(--chapter-field);color:#283b4b;box-shadow:inset 3px 0 var(--chapter-accent)}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-text>small{color:#536274}
+.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-order,.opening[data-act=chapter] .book-project-entry[aria-pressed=true] .entry-arrow{color:var(--chapter-accent)}
+.opening[data-act=chapter] .preview-title,.opening .page{color:#283b4b}
+.opening .preview-category,.opening[data-act=chapter] .role small{color:#834f70}
+.opening[data-act=chapter] .selected-project-running b,.opening[data-act=chapter] .preview-image .image-corner{background:var(--chapter-field);color:#283b4b}
+.opening[data-act=chapter] .reading-note{background:var(--chapter-field);color:#283b4b;border-right-color:var(--chapter-accent)}
+.opening[data-act=chapter] .reading-note:hover{background:#4a7690;color:white;border-right-color:#834f70}
+.opening[data-act=chapter] .preview-typeplate{background:var(--chapter-gradient);color:white}
+.opening[data-act=chapter] .preview-typeplate>strong,.opening[data-act=chapter] .typeplate-kind{background:transparent}
+.opening[data-act=intro] .left-page{background:linear-gradient(110deg,#565881,#4a7690);color:white}
+.opening[data-act=intro] .prose-mark{color:#d8c1cf}
+.opening[data-act=intro] .author-kicker{color:#834f70}
+.opening[data-act=index] .right-page{background:linear-gradient(90deg,#283b4b33,transparent 12%),var(--chapter-gradient);color:white}
+.opening[data-act=index] .chapter-invitation h2 small,.opening[data-act=index] .chapter-invitation>p,.opening[data-act=index] .chapter-invitation .chapter-english,.opening[data-act=index] .chapter-samples,.opening[data-act=index] .right-page .page-bottom{color:#fff}
+.opening[data-act=index] .chapter-samples{border-color:#ffffff50}
+.opening[data-act=index] .chapter-invitation button{background:#fff;color:#4a7690}
+.opening[data-act=index] .question-index button[aria-pressed=true]{background:#d8d1dc;color:#283b4b;box-shadow:inset 3px 0 #834f70}
+.opening[data-act=index] .question-index button[aria-pressed=true] h3 small,.opening[data-act=index] .question-index button[aria-pressed=true] p{color:#536274}
+.opening[data-act=index] .question-index button[aria-pressed=true]>span{color:#834f70}
+.opening .chapter-tabs button{background:#f0edf1;color:#626276;border-color:#c6c0ca;filter:none}
+.opening .chapter-tabs button:nth-child(2){background:#e1e8eb}
+.opening .chapter-tabs button:nth-child(3){background:#e8dfe5}
+.opening .chapter-tabs button[aria-current=page]{background:var(--chapter-gradient)!important;color:#fff!important;border-color:#708e9a}
+.opening .chapter-tabs button[aria-current=page] b{background:#ffffffeb;color:#4a7690}
+/* The archive keeps its card layout; all six tones now share the reference pigments. */
+.tone-0{--accent:#834f70;--bright:#a95262;--wash:#eee1e8;--second:#565881}
+.tone-1{--accent:#4a7690;--bright:#708e9a;--wash:#e2eaee;--second:#565881}
+.tone-2{--accent:#834f70;--bright:#834f70;--wash:#e9e0e8;--second:#708e9a}
+.tone-3{--accent:#565881;--bright:#565881;--wash:#e5e4ee;--second:#708e9a}
+.tone-4{--accent:#4a7690;--bright:#4a7690;--wash:#e0e8ed;--second:#834f70}
+.tone-5{--accent:#a95262;--bright:#a95262;--wash:#f0e3e5;--second:#708e9a}
+.paper-number{background:linear-gradient(120deg,var(--bright),var(--second));background-clip:text;-webkit-background-clip:text;color:transparent;opacity:.30}
+.filters button[aria-pressed=true],.project-card .select-project[aria-pressed=true]{background:#e2eaee;border-color:#708e9a;color:#4a7690}
+.curated-callout{background:#ebe8ef}
+.opening[data-act=cover]{background:radial-gradient(ellipse at 7% 12%,#834f700a,transparent 58%),radial-gradient(ellipse at 92% 80%,#4a76900d,transparent 60%),#f3f2f2}

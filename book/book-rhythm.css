@@ -1,0 +1,92 @@
+/* Fixed trims, deliberate hierarchy. No global font inflation or image zoom. */
+:root{--type-body:17px;--type-note:14px}
+body,button,input,select{font-family:'Helvetica Neue',Arial,'Book Sans','PingFang SC',sans-serif}
+.nav nav,.nav>button{font-size:15px}.wordmark strong{font-size:25px}
+/* Cover trim is immutable; its image blocks preserve their own geometry. */
+@media(min-width:701px){
+ .opening .project-cover-shell .scrapbook{width:640px;height:940px;min-height:940px;max-height:940px;padding:26px 32px 25px 36px;display:grid;grid-template-rows:28px 132px 425px 218px 62px;gap:0;overflow:hidden}
+ .opening .project-cover-shell .book-heading{height:132px;margin:0}
+ .opening .project-cover-shell .book-heading h1{font-size:78px;line-height:.88;top:16px;letter-spacing:-3px}
+ .opening .project-cover-shell .date-note{font-size:16px;top:25px}
+ .opening .project-cover-shell .cover-identity{display:none}
+ .opening .project-cover-shell .collage{width:100%;height:425px;zoom:1;margin:0}
+ .opening .project-cover-shell .p-4d{left:52%;top:12px;width:45%;height:145px}
+ .opening .project-cover-shell .p-lumi{left:1%;top:58px;width:47%;height:150px}
+ .opening .project-cover-shell .p-rujuan{left:52%;top:181px;width:46%;height:145px}
+ .opening .project-cover-shell .p-wodue{left:3%;top:263px;width:46%;height:144px}
+ .opening .project-cover-shell .p-garden{left:61%;top:329px;width:33%;height:85px}
+ .opening .project-cover-shell .p-exhibition{left:27%;top:194px;width:29%;height:91px}
+ .opening .project-cover-shell .project-print{padding:5px;background:#fffdf9}
+ .opening .project-cover-shell .project-print figcaption{display:none}
+ .opening .project-cover-shell .project-print img{height:100%;object-fit:cover}
+ .opening .project-cover-shell .tape{top:42px}.opening .project-cover-shell .tape.two{top:173px}.opening .project-cover-shell .tape.three{top:255px}
+ .opening .project-cover-shell .dot{left:2%;top:135px;width:16px;height:16px}.opening .project-cover-shell .dot.d2{left:91%;top:312px;width:22px;height:22px}.opening .project-cover-shell .dot.d3{left:43%;top:394px;width:16px;height:16px}
+ .opening .project-cover-shell .clip{right:8px;top:108px}
+ .opening .project-cover-shell .handwritten{font:400 17px/1.2 'Helvetica Neue',Arial,sans-serif}
+ .opening .project-cover-shell .h1{left:4%;top:15px}.opening .project-cover-shell .h2{left:53%;top:320px}.opening .project-cover-shell .h3{display:none}.opening .project-cover-shell .h4{left:2%;top:211px}
+ .opening .project-cover-shell .scribbles{display:none}
+ .opening .project-cover-shell .running{font-size:16px;letter-spacing:.04em}
+ .opening .project-cover-shell .cover-copy{display:grid;grid-template-columns:1.35fr 1fr;gap:29px;align-items:start;padding:19px 0 0;margin:0;border-color:#ccc6d0}
+ .opening .project-cover-shell .cover-copy .author-cover-label{font:500 16px/1.3 'Helvetica Neue',Arial,sans-serif;letter-spacing:.07em;margin:0 0 13px;color:#834f70}
+ .opening .project-cover-shell .cover-copy .cover-education{font:400 17px/1.6 'Book Sans','PingFang SC',sans-serif;letter-spacing:0;margin:0}
+ .opening .project-cover-shell .cover-copy .cover-practice{font:400 23px/1.4 'Book Sans','PingFang SC',sans-serif;letter-spacing:-.02em;margin-top:19px}
+ .opening .project-cover-shell .cover-translation{padding-top:34px;max-width:100%}
+ .opening .project-cover-shell .cover-copy .cover-education-en{font:400 17px/1.5 'Helvetica Neue',Arial,sans-serif;color:#627080;margin:0}
+ .opening .project-cover-shell .cover-copy .cover-practice-en{font:400 17px/1.5 'Helvetica Neue',Arial,sans-serif;color:#4a7690;margin-top:15px}
+ .opening .project-cover-shell .cover-footer{margin:0;padding-top:12px;align-items:start}
+ .opening .project-cover-shell .cover-footer p,.opening .project-cover-shell .cover-footer button{font-size:18px;line-height:1.4}
+ .opening .project-cover-shell .cover-footer small{font-size:16px;margin-top:5px}
+}
+/* The book keeps its established 1168 × 760 trim in all reading states. */
+.opening .page .running,.opening .page-bottom,.opening .page-bottom a,.opening .page-bottom button{font-size:14px;letter-spacing:.02em}
+.opening .reading-controls button,.opening .reading-controls #chapter-indicator,.opening .reading-controls #paper-sound{font-size:14px}
+.opening .directory-label{font-size:14px;letter-spacing:.02em;padding-top:20px;padding-bottom:12px}
+.opening[data-act=chapter] .chapter-question{font-size:34px!important;font-weight:500;line-height:1.2!important;letter-spacing:-.02em;margin-bottom:19px!important}
+.opening[data-act=chapter] .chapter-question small{font-size:15px;margin-top:10px;line-height:1.4}
+.opening[data-act=chapter] .book-intro{font-size:15px;line-height:1.65;max-width:91%}
+.opening[data-act=chapter] .entry-text>b{font-size:18px;line-height:1.32;font-weight:500;letter-spacing:0}
+.opening[data-act=chapter] .entry-text>small{font-size:14px;line-height:1.4;margin-top:5px}
+.opening[data-act=chapter] .entry-order{font-size:14px;color:#8a7d8a}
+.opening[data-act=chapter] .book-project-entry{min-height:88px;padding-top:13px;padding-bottom:15px}
+.opening[data-density=dense][data-act=chapter] .chapter-masthead{min-height:176px;padding-block:17px}
+.opening[data-density=dense][data-act=chapter] .chapter-question{font-size:30px!important;margin-bottom:12px!important}
+.opening[data-density=dense][data-act=chapter] .entry-text>b{font-size:17px;line-height:1.3}
+.opening[data-density=dense][data-act=chapter] .entry-text>small{font-size:14px;margin-top:5px}
+.opening[data-density=dense][data-act=chapter] .book-project-entry{min-height:73px;padding-block:10px}
+.opening[data-act=chapter] .preview-category{font-size:14px;font-weight:400;letter-spacing:.02em}
+.opening[data-act=chapter] .preview-title{font-size:36px;font-weight:500;line-height:1.1;letter-spacing:-.025em;margin-top:8px}
+.opening[data-act=chapter] .preview-title.long-title{font-size:28px;line-height:1.18}
+.opening[data-act=chapter] .preview-meta{font-size:14px;line-height:1.4}
+.opening[data-act=chapter] .preview-summary{font-size:18px;line-height:1.7;max-width:91%;margin-top:19px}
+.opening[data-act=chapter] .role{display:block;max-width:90%;margin-top:22px}
+.opening[data-act=chapter] .role small{display:block;font-size:14px;line-height:1.4;margin-bottom:5px}
+.opening[data-act=chapter] .role p{font-size:15px;line-height:1.6}
+.opening[data-act=chapter] .reading-note b{font-size:17px;font-weight:500}
+.opening[data-act=chapter] .reading-note small{font-size:14px}
+/* Foreword: one large voice; facts form a quieter, narrower column opposite it. */
+.opening[data-act=intro] .quiet-prose{margin-top:43px}
+.opening[data-act=intro] .prose-mark{font-size:88px;margin-bottom:53px}
+.opening[data-act=intro] .quiet-prose strong{font-size:32px;line-height:1.4;font-weight:400;margin-bottom:21px}
+.opening[data-act=intro] .quiet-prose>p:first-of-type>span{font-size:25px;line-height:1.8}
+.opening[data-act=intro] .quiet-prose p[lang=en]{font-size:18px;line-height:1.65;margin-top:48px;max-width:83%}
+.opening[data-act=intro] .author-frontispiece{padding-top:33px}
+.opening[data-act=intro] .author-kicker{font-size:14px;letter-spacing:.07em;margin-bottom:12px}
+.opening[data-act=intro] .author-frontispiece h2{font-size:53px;font-weight:400;line-height:1.1;margin-bottom:33px}
+.opening[data-act=intro] .author-bio>p{font-size:17px;line-height:1.75;margin-bottom:19px;max-width:94%}
+.opening[data-act=intro] .author-bio>p+p{font-size:17px;line-height:1.75;max-width:84%;color:#5c6878}
+.opening[data-act=intro] .author-bio>div[lang=en]{margin-top:26px;max-width:87%;padding-left:17px;border-left:2px solid #d8d1dc}
+.opening[data-act=intro] .author-bio>div[lang=en] p{font-size:14px;line-height:1.65;margin-bottom:11px}
+.opening[data-act=intro] .author-connect>div,.opening[data-act=intro] .author-connect button,.opening[data-act=intro] .author-cv{font-size:14px}
+/* Lists and project notes keep the familiar web scale, with compact metadata. */
+.section-top h2,.writing>h2{font-size:36px;line-height:1.3;font-weight:500}.eyebrow{font-size:14px;margin-bottom:12px}
+.paper-name h4{font-size:28px;font-weight:500;line-height:1.25}.paper-top,.paper-tags,.paper-foot,.archive-meta,.filters button,.search input{font-size:14px}.paper-summary{font-size:17px;line-height:1.75;max-width:30em}
+.journal-row h3{font-size:25px;font-weight:500;line-height:1.35}.journal-row p,.about p,.case-body p,.case-chapters p{font-size:17px;line-height:1.8}.journal-row time,.journal-row span,.case-figure figcaption,.presentation-link,.presentation-pages summary,.social-links,.social-links button,.footer{font-size:14px}
+@media(max-width:700px){.opening .project-cover-shell .cover-copy{display:block}.opening .project-cover-shell .cover-copy .cover-practice{font-size:23px;margin-top:17px}.opening .project-cover-shell .cover-translation{padding-top:19px}.opening .project-cover-shell .cover-copy p{font-size:16px}.opening[data-act=intro] .author-frontispiece{height:auto}.opening[data-act=intro] .author-connect{margin-top:27px}.opening .book-project-entry{min-height:82px!important}}
+
+/* Readable project narratives drawn from the project documentation. */
+.case-points{margin:18px 0 0;padding-left:22px;max-width:700px}
+.case-points li{font-size:17px;line-height:1.85;padding-left:4px;margin:0 0 12px}
+.case-points li::marker{color:#834f70}
+.case-readme-source{margin-top:35px;border-top:1px solid #c9bec8;padding-top:16px;font-size:14px;line-height:1.8;color:#67717c}
+.case-readme-source a{display:inline-block;margin-left:8px;color:#4a7690;border-bottom:1px solid #708e9a}
+@media(max-width:700px){.case-points li{font-size:16px}.case-readme-source a{display:block;margin:8px 0 0;width:fit-content}}
