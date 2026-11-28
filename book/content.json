@@ -114,6 +114,10 @@
       ],
       "links": [
         {
+          "label": "打开在线演示（只读） / View live demo",
+          "url": "https://amalia6767.github.io/curator/"
+        },
+        {
           "label": "完整演示文稿 / Full presentation · 12 pages",
           "url": "assets/4d-curator-v16.pdf"
         }
