@@ -93,8 +93,6 @@ body,button,input,select{font-family:'Helvetica Neue',Arial,'Book Sans','PingFan
 
 /* The author pages share the same two résumé links. */
 .cv-options { margin: 0 0 18px; }
-.cv-options .cv-label { margin: 0 0 7px; font-size: 12px; line-height: 1.35; color: #596571; }
-.cv-label span { color: inherit; }
 .cv-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .cv-option {
   --cv-accent: #834f70;
